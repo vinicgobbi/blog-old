@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="920" height="420" rx="16" fill="#ffffff"/>
+
+  <!-- Pedido -->
+  <rect x="30" y="24" width="860" height="48" rx="10" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="50" y="54" font-size="14" fill="#5b21b6">Pedido:</text>
+  <text x="112" y="54" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="bold" fill="#6d28d9">GET /blog/2026/11/foto.png</text>
+  <text x="870" y="54" text-anchor="end" font-size="13" fill="#5b21b6">DocumentRoot /var/www/site/public</text>
+
+  <!-- Escada de pastas -->
+  <g font-family="Consolas, Menlo, monospace" font-size="14">
+    <rect x="30" y="92" width="420" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="46" y="117" fill="#334155">/var/www/site/public/</text>
+    <rect x="70" y="142" width="380" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="86" y="167" fill="#334155">.../public/blog/</text>
+    <rect x="110" y="192" width="340" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="126" y="217" fill="#334155">.../public/blog/2026/</text>
+    <rect x="150" y="242" width="300" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="166" y="267" fill="#334155">.../public/blog/2026/11/</text>
+    <rect x="190" y="292" width="260" height="40" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="206" y="317" fill="#7c2d12" font-weight="bold">foto.png</text>
+  </g>
+
+  <!-- Tentativas -->
+  <g font-family="Consolas, Menlo, monospace" font-size="13">
+    <rect x="490" y="92" width="400" height="40" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+    <text x="506" y="117" fill="#166534">abre .htaccess</text>
+    <text x="874" y="117" text-anchor="end" fill="#16a34a" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold">existe: lê e interpreta</text>
+    <rect x="490" y="142" width="400" height="40" rx="8" fill="#ffffff" stroke="#fdba74" stroke-dasharray="5 4"/>
+    <text x="506" y="167" fill="#9a3412">tenta abrir .htaccess</text>
+    <text x="874" y="167" text-anchor="end" fill="#c2410c" font-family="Segoe UI, Helvetica, Arial, sans-serif">não existe</text>
+    <rect x="490" y="192" width="400" height="40" rx="8" fill="#ffffff" stroke="#fdba74" stroke-dasharray="5 4"/>
+    <text x="506" y="217" fill="#9a3412">tenta abrir .htaccess</text>
+    <text x="874" y="217" text-anchor="end" fill="#c2410c" font-family="Segoe UI, Helvetica, Arial, sans-serif">não existe</text>
+    <rect x="490" y="242" width="400" height="40" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+    <text x="506" y="267" fill="#166534">abre .htaccess</text>
+    <text x="874" y="267" text-anchor="end" fill="#16a34a" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold">existe: lê e interpreta</text>
+    <rect x="490" y="292" width="400" height="40" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="506" y="317" fill="#7c2d12">só agora serve o arquivo</text>
+  </g>
+  <g stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 4">
+    <line x1="452" y1="112" x2="488" y2="112"/><line x1="452" y1="162" x2="488" y2="162"/>
+    <line x1="452" y1="212" x2="488" y2="212"/><line x1="452" y1="262" x2="488" y2="262"/>
+    <line x1="452" y1="312" x2="488" y2="312"/>
+  </g>
+
+  <!-- Legenda -->
+  <rect x="24" y="350" width="872" height="56" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="460" y="374" text-anchor="middle" font-size="13" fill="#334155">Com <tspan font-family="Consolas, Menlo, monospace" font-weight="bold">AllowOverride</tspan> liberado, isso se repete <tspan font-weight="bold" fill="#ea580c">em todo pedido</tspan>, para cada imagem, CSS e script.</text>
+  <text x="460" y="394" text-anchor="middle" font-size="13" fill="#334155">Na configuração principal, as mesmas regras são lidas <tspan font-weight="bold" fill="#16a34a">uma vez só</tspan>, quando o Apache sobe.</text>
+</svg>
