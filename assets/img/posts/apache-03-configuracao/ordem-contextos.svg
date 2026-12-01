@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="seta-cinza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+    </marker>
+    <linearGradient id="forca" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e2e8f0"/>
+      <stop offset="1" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="330" rx="16" fill="#ffffff"/>
+
+  <!-- Etapas -->
+  <g font-size="12" text-anchor="middle">
+    <!-- 1 -->
+    <rect x="20" y="40" width="156" height="150" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="98" cy="40" r="16" fill="#64748b"/><text x="98" y="45" fill="#ffffff" font-size="14" font-weight="bold">1</text>
+    <text x="98" y="86" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="bold" fill="#0f172a">&lt;Directory&gt;</text>
+    <text x="98" y="106" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="bold" fill="#0f172a">.htaccess</text>
+    <text x="98" y="138" fill="#475569">do caminho mais</text>
+    <text x="98" y="155" fill="#475569">curto para o</text>
+    <text x="98" y="172" fill="#475569">mais longo</text>
+
+    <!-- 2 -->
+    <rect x="202" y="40" width="156" height="150" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="280" cy="40" r="16" fill="#64748b"/><text x="280" y="45" fill="#ffffff" font-size="14" font-weight="bold">2</text>
+    <text x="280" y="96" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="bold" fill="#0f172a">&lt;DirectoryMatch&gt;</text>
+    <text x="280" y="138" fill="#475569">pastas com</text>
+    <text x="280" y="155" fill="#475569">expressão regular</text>
+
+    <!-- 3 -->
+    <rect x="384" y="40" width="156" height="150" rx="12" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+    <circle cx="462" cy="40" r="16" fill="#f97316"/><text x="462" y="45" fill="#ffffff" font-size="14" font-weight="bold">3</text>
+    <text x="462" y="86" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="bold" fill="#7c2d12">&lt;Files&gt;</text>
+    <text x="462" y="106" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="bold" fill="#7c2d12">&lt;FilesMatch&gt;</text>
+    <text x="462" y="138" fill="#9a3412">nome do arquivo</text>
+
+    <!-- 4 -->
+    <rect x="566" y="40" width="156" height="150" rx="12" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+    <circle cx="644" cy="40" r="16" fill="#ea580c"/><text x="644" y="45" fill="#ffffff" font-size="14" font-weight="bold">4</text>
+    <text x="644" y="86" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="bold" fill="#7c2d12">&lt;Location&gt;</text>
+    <text x="644" y="106" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="bold" fill="#7c2d12">&lt;LocationMatch&gt;</text>
+    <text x="644" y="138" fill="#9a3412">caminho da URL</text>
+
+    <!-- 5 -->
+    <rect x="748" y="40" width="152" height="150" rx="12" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+    <circle cx="824" cy="40" r="16" fill="#c2410c"/><text x="824" y="45" fill="#ffffff" font-size="14" font-weight="bold">5</text>
+    <text x="824" y="96" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="bold" fill="#7c2d12">&lt;If&gt;</text>
+    <text x="824" y="138" fill="#9a3412">condições</text>
+    <text x="824" y="155" fill="#9a3412">(fica para depois)</text>
+  </g>
+
+  <!-- setas entre etapas -->
+  <g stroke="#94a3b8" stroke-width="2" marker-end="url(#seta-cinza)">
+    <line x1="178" y1="115" x2="199" y2="115"/>
+    <line x1="360" y1="115" x2="381" y2="115"/>
+    <line x1="542" y1="115" x2="563" y2="115"/>
+    <line x1="724" y1="115" x2="745" y2="115"/>
+  </g>
+
+  <!-- barra de prioridade -->
+  <rect x="20" y="214" width="880" height="14" rx="7" fill="url(#forca)"/>
+  <text x="20" y="250" font-size="13" fill="#64748b">aplicado primeiro</text>
+  <text x="900" y="250" text-anchor="end" font-size="13" font-weight="bold" fill="#c2410c">aplicado por último: ganha</text>
+
+  <!-- Legenda -->
+  <rect x="24" y="268" width="872" height="44" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="460" y="295" text-anchor="middle" font-size="13" fill="#334155">Se duas etapas definem a mesma coisa, vale a da direita. Por isso um <tspan font-family="Consolas, Menlo, monospace" font-weight="bold">&lt;Location&gt;</tspan> sobrescreve um <tspan font-family="Consolas, Menlo, monospace" font-weight="bold">&lt;Directory&gt;</tspan>.</text>
+</svg>

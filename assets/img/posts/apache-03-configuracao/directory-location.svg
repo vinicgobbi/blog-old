@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="seta-cinza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="920" height="430" rx="16" fill="#ffffff"/>
+
+  <!-- Mundo da URL -->
+  <rect x="20" y="20" width="880" height="130" rx="12" fill="#f5f3ff" stroke="#ddd6fe"/>
+  <text x="40" y="50" font-size="15" font-weight="bold" fill="#5b21b6">O que o navegador pede (URL)</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="17">
+    <rect x="40" y="66" width="520" height="44" rx="8" fill="#ffffff" stroke="#c4b5fd"/>
+    <text x="58" y="94"><tspan fill="#94a3b8">http://192.168.15.150</tspan><tspan fill="#6d28d9" font-weight="bold">/arquivos/notas.txt</tspan></text>
+  </g>
+  <rect x="600" y="62" width="280" height="52" rx="10" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="740" y="86" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="bold" fill="#5b21b6">&lt;Location /arquivos&gt;</text>
+  <text x="740" y="104" text-anchor="middle" font-size="12" fill="#6d28d9">casa com o caminho da URL</text>
+  <text x="40" y="134" font-size="12" fill="#6d28d9">Vale mesmo para endereços que não existem no disco, como /server-status.</text>
+
+  <!-- Tradução -->
+  <line x1="300" y1="152" x2="300" y2="226" stroke="#475569" stroke-width="2.5" marker-end="url(#seta-cinza)"/>
+  <rect x="320" y="168" width="300" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="470" y="186" text-anchor="middle" font-size="12" fill="#475569">o Apache junta com o</text>
+  <text x="470" y="203" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="bold" fill="#0f172a">DocumentRoot /var/www/html</text>
+
+  <!-- Mundo do disco -->
+  <rect x="20" y="230" width="880" height="130" rx="12" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="40" y="260" font-size="15" font-weight="bold" fill="#9a3412">O arquivo que ele procura (disco)</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="17">
+    <rect x="40" y="276" width="420" height="44" rx="8" fill="#ffffff" stroke="#fdba74"/>
+    <text x="58" y="304"><tspan fill="#c2410c" font-weight="bold">/var/www/html/arquivos/</tspan><tspan fill="#ea580c" font-weight="bold">notas.txt</tspan></text>
+  </g>
+  <rect x="472" y="272" width="266" height="52" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="605" y="295" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="bold" fill="#9a3412">&lt;Directory /var/www/html/arquivos&gt;</text>
+  <text x="605" y="314" text-anchor="middle" font-size="12" fill="#9a3412">casa com a pasta</text>
+  <rect x="750" y="272" width="130" height="52" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="815" y="295" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="bold" fill="#9a3412">&lt;Files notas.txt&gt;</text>
+  <text x="815" y="314" text-anchor="middle" font-size="12" fill="#9a3412">casa com o nome</text>
+  <text x="40" y="344" font-size="12" fill="#9a3412">Valem não importa por qual URL o arquivo foi alcançado. Use estes para proteger arquivos.</text>
+
+  <!-- Legenda -->
+  <rect x="24" y="374" width="872" height="44" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="460" y="401" text-anchor="middle" font-size="13" fill="#334155">Uma requisição, três jeitos de mirar nela: pela <tspan font-weight="bold" fill="#7c3aed">URL</tspan>, pela <tspan font-weight="bold" fill="#ea580c">pasta</tspan> ou pelo <tspan font-weight="bold" fill="#ea580c">nome do arquivo</tspan>.</text>
+</svg>
