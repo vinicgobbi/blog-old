@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ea580c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#334155"/>
+    </pattern>
+    <linearGradient id="unidade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="630" fill="url(#fundo)"/>
+  <rect width="1200" height="630" fill="url(#pontos)" opacity="0.6"/>
+  <circle cx="900" cy="320" r="340" fill="url(#brilho)"/>
+  <rect x="0" y="0" width="10" height="630" fill="#ea580c"/>
+
+  <!-- Texto -->
+  <rect x="80" y="130" width="250" height="44" rx="22" fill="#ea580c" fill-opacity="0.15" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="205.0" y="159" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="2" fill="#fdba74">SÉRIE APACHE · #9</text>
+
+  <text x="80" y="275" font-size="68" font-weight="800" fill="#f8fafc">Proxy</text>
+  <text x="80" y="355" font-size="68" font-weight="800" fill="#fb923c">reverso</text>
+  <text x="80" y="420" font-size="30" fill="#cbd5e1">Apache na frente das aplicações</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#64748b">
+    <text x="80" y="555">blog.vinicgobbi.dev.br</text>
+  </g>
+
+  <!-- Ilustração -->
+  <!-- Cliente -->
+  <rect x="610" y="270" width="110" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="624" cy="284" r="4" fill="#ef4444"/><circle cx="637" cy="284" r="4" fill="#f59e0b"/><circle cx="650" cy="284" r="4" fill="#22c55e"/>
+  <rect x="622" y="298" width="86" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="622" y="314" width="70" height="6" rx="3" fill="#e2e8f0"/>
+  <rect x="622" y="326" width="80" height="6" rx="3" fill="#e2e8f0"/>
+  <line x1="724" y1="310" x2="782" y2="310" stroke="#4ade80" stroke-width="3" marker-end="url(#seta-verde)"/>
+  <text x="753" y="298" text-anchor="middle" font-size="12" fill="#86efac" font-family="Consolas, Menlo, monospace">:443</text>
+
+  <!-- Apache -->
+  <rect x="790" y="230" width="140" height="160" rx="16" fill="#0b1220" stroke="#fb923c" stroke-width="3"/>
+  <text x="860" y="300" text-anchor="middle" font-size="21" font-weight="800" fill="#fdba74">Apache</text>
+  <text x="860" y="324" text-anchor="middle" font-size="13" fill="#94a3b8" font-family="Consolas, Menlo, monospace">ProxyPass</text>
+  <g transform="translate(851 336)">
+    <rect x="0" y="9" width="18" height="14" rx="2" fill="#16a34a"/>
+    <path d="M3 9 v-3 a6 6 0 0 1 12 0 v3" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+  </g>
+
+  <!-- Rede interna -->
+  <rect x="960" y="140" width="170" height="340" rx="14" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="1045" y="166" text-anchor="middle" font-size="13" fill="#94a3b8" font-family="Consolas, Menlo, monospace">127.0.0.1</text>
+  <path d="M932 310 C 950 310, 950 222, 978 222" fill="none" stroke="#60a5fa" stroke-width="2.5" marker-end="url(#seta-azul)"/>
+  <rect x="984" y="190" width="128" height="64" rx="10" fill="url(#unidade)" stroke="#60a5fa" stroke-width="2"/>
+  <text x="1048" y="218" text-anchor="middle" font-size="17" font-weight="bold" fill="#60a5fa">Python</text>
+  <text x="1048" y="240" text-anchor="middle" font-size="14" fill="#cbd5e1" font-family="Consolas, Menlo, monospace">:8000</text>
+  <path d="M932 310 C 950 310, 950 322, 978 322" fill="none" stroke="#4ade80" stroke-width="2.5" marker-end="url(#seta-azul)"/>
+  <rect x="984" y="290" width="128" height="64" rx="10" fill="url(#unidade)" stroke="#4ade80" stroke-width="2"/>
+  <text x="1048" y="318" text-anchor="middle" font-size="17" font-weight="bold" fill="#4ade80">Node</text>
+  <text x="1048" y="340" text-anchor="middle" font-size="14" fill="#cbd5e1" font-family="Consolas, Menlo, monospace">:3000</text>
+  <path d="M932 310 C 950 310, 950 422, 978 422" fill="none" stroke="#a78bfa" stroke-width="2.5" marker-end="url(#seta-azul)"/>
+  <rect x="984" y="390" width="128" height="64" rx="10" fill="url(#unidade)" stroke="#a78bfa" stroke-width="2"/>
+  <text x="1048" y="418" text-anchor="middle" font-size="17" font-weight="bold" fill="#a78bfa">Docker</text>
+  <text x="1048" y="440" text-anchor="middle" font-size="14" fill="#cbd5e1" font-family="Consolas, Menlo, monospace">:3001</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/>
+    </marker>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="seta-vermelha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="920" height="460" rx="16" fill="#ffffff"/>
+
+  <!-- Internet -->
+  <text x="110" y="40" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">Internet</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="11.5">
+    <rect x="20" y="60" width="196" height="54" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+    <text x="34" y="82" fill="#475569">https://</text>
+    <text x="34" y="100" fill="#0f172a" font-weight="bold">app.vinicgobbi.dev.br</text>
+    <rect x="20" y="154" width="196" height="54" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+    <text x="34" y="176" fill="#475569">https://</text>
+    <text x="34" y="194" fill="#0f172a" font-weight="bold">status.vinicgobbi.dev.br</text>
+    <rect x="20" y="248" width="196" height="54" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+    <text x="34" y="270" fill="#475569">https://</text>
+    <text x="34" y="288" fill="#0f172a" font-weight="bold">wiki.vinicgobbi.dev.br</text>
+  </g>
+  <g stroke="#16a34a" stroke-width="2.5" fill="none" marker-end="url(#seta-verde)">
+    <path d="M218 87 C 250 87, 250 170, 276 175"/>
+    <path d="M218 181 L276 181"/>
+    <path d="M218 275 C 250 275, 250 192, 276 187"/>
+  </g>
+  <text x="252" y="138" text-anchor="middle" font-size="11" font-weight="bold" fill="#16a34a">:443</text>
+
+  <!-- Apache -->
+  <rect x="280" y="80" width="220" height="210" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
+  <text x="390" y="110" text-anchor="middle" font-size="16" font-weight="bold" fill="#9a3412">Apache</text>
+  <g font-size="12" fill="#7c2d12">
+    <text x="300" y="140">✓ TLS / certificados</text>
+    <text x="300" y="162">✓ Virtual Hosts</text>
+    <text x="300" y="184">✓ logs e compressão</text>
+    <text x="300" y="206">✓ cabeçalhos X-Forwarded-*</text>
+  </g>
+  <rect x="300" y="222" width="180" height="50" rx="8" fill="#ffffff" stroke="#fdba74"/>
+  <text x="390" y="244" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#c2410c">ProxyPass</text>
+  <text x="390" y="262" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#c2410c">ProxyPassReverse</text>
+
+  <!-- Rede interna -->
+  <rect x="560" y="24" width="340" height="300" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="7 5"/>
+  <text x="730" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#334155">só no servidor: 127.0.0.1</text>
+
+  <g stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#seta-azul)">
+    <path d="M502 150 C 540 150, 545 95, 592 95"/>
+    <path d="M502 180 L592 180"/>
+  </g>
+  <path d="M502 210 C 540 210, 545 265, 592 265" stroke="#ea580c" stroke-width="2.5" fill="none" stroke-dasharray="6 4"/>
+  <text x="547" y="208" text-anchor="middle" font-size="11" fill="#2563eb" font-weight="bold">HTTP</text>
+
+  <rect x="596" y="68" width="284" height="56" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="612" y="92" font-size="14" font-weight="bold" fill="#1e3a8a">App Python</text>
+  <text x="612" y="112" font-family="Consolas, Menlo, monospace" font-size="12" fill="#1e40af">127.0.0.1:8000</text>
+  <rect x="596" y="152" width="284" height="56" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="612" y="176" font-size="14" font-weight="bold" fill="#4c1d95">Uptime Kuma (Docker)</text>
+  <text x="612" y="196" font-family="Consolas, Menlo, monospace" font-size="12" fill="#5b21b6">127.0.0.1:3001 · WebSocket</text>
+  <rect x="596" y="238" width="284" height="56" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="612" y="262" font-size="14" font-weight="bold" fill="#7c2d12">Arquivos estáticos</text>
+  <text x="612" y="282" font-family="Consolas, Menlo, monospace" font-size="12" fill="#9a3412">/var/www/wiki (sem proxy)</text>
+
+  <!-- Acesso direto bloqueado -->
+  <path d="M110 330 C 110 370, 600 370, 640 330" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#seta-vermelha)"/>
+  <g transform="translate(372 357)">
+    <circle r="13" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+    <line x1="-6" y1="-6" x2="6" y2="6" stroke="#dc2626" stroke-width="2.5"/><line x1="6" y1="-6" x2="-6" y2="6" stroke="#dc2626" stroke-width="2.5"/>
+  </g>
+  <text x="372" y="392" text-anchor="middle" font-size="12" fill="#b91c1c">acesso direto à porta da aplicação: bloqueado</text>
+
+  <!-- Legenda -->
+  <rect x="24" y="404" width="872" height="40" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="460" y="429" text-anchor="middle" font-size="13" fill="#334155">O visitante só fala com o Apache, sempre por HTTPS. As aplicações escutam no <tspan font-family="Consolas, Menlo, monospace" font-weight="bold">127.0.0.1</tspan> e nem sabem que existe certificado.</text>
+</svg>
