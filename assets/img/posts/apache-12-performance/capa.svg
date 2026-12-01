@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ea580c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#334155"/>
+    </pattern>
+    <linearGradient id="unidade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="630" fill="url(#fundo)"/>
+  <rect width="1200" height="630" fill="url(#pontos)" opacity="0.6"/>
+  <circle cx="900" cy="320" r="340" fill="url(#brilho)"/>
+  <rect x="0" y="0" width="10" height="630" fill="#ea580c"/>
+
+  <!-- Texto -->
+  <rect x="80" y="130" width="268" height="44" rx="22" fill="#ea580c" fill-opacity="0.15" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="214.0" y="159" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="2" fill="#fdba74">SÉRIE APACHE · #12</text>
+
+  <text x="80" y="275" font-size="68" font-weight="800" fill="#f8fafc">Ganhando</text>
+  <text x="80" y="355" font-size="68" font-weight="800" fill="#fb923c">performance</text>
+  <text x="80" y="420" font-size="30" fill="#cbd5e1">compressão, cache e benchmark</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#64748b">
+    <text x="80" y="555">blog.vinicgobbi.dev.br</text>
+  </g>
+
+  <!-- Ilustração -->
+  <!-- Velocímetro -->
+  <path d="M710.3 398.1 A170 170 0 1 1 1029.7 398.1" fill="none" stroke="#334155" stroke-width="14" stroke-linecap="round"/>
+  <line x1="729.0" y1="391.3" x2="746.0" y2="385.1" stroke="#4ade80" stroke-width="5" stroke-linecap="round"/>
+  <line x1="720.1" y1="334.8" x2="738.1" y2="335.4" stroke="#4ade80" stroke-width="5" stroke-linecap="round"/>
+  <line x1="733.0" y1="279.0" x2="749.4" y2="286.3" stroke="#4ade80" stroke-width="5" stroke-linecap="round"/>
+  <line x1="765.8" y1="232.1" x2="778.3" y2="245.0" stroke="#4ade80" stroke-width="5" stroke-linecap="round"/>
+  <line x1="813.8" y1="200.9" x2="820.6" y2="217.6" stroke="#facc15" stroke-width="5" stroke-linecap="round"/>
+  <line x1="870.0" y1="190.0" x2="870.0" y2="208.0" stroke="#facc15" stroke-width="5" stroke-linecap="round"/>
+  <line x1="926.2" y1="200.9" x2="919.4" y2="217.6" stroke="#facc15" stroke-width="5" stroke-linecap="round"/>
+  <line x1="974.2" y1="232.1" x2="961.7" y2="245.0" stroke="#facc15" stroke-width="5" stroke-linecap="round"/>
+  <line x1="1007.0" y1="279.0" x2="990.6" y2="286.3" stroke="#fb923c" stroke-width="5" stroke-linecap="round"/>
+  <line x1="1019.9" y1="334.8" x2="1001.9" y2="335.4" stroke="#fb923c" stroke-width="5" stroke-linecap="round"/>
+  <line x1="1011.0" y1="391.3" x2="994.0" y2="385.1" stroke="#fb923c" stroke-width="5" stroke-linecap="round"/>
+  <line x1="870" y1="340" x2="990.0" y2="340.4" stroke="#fb923c" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="870" cy="340" r="16" fill="#fb923c"/><circle cx="870" cy="340" r="6" fill="#0f172a"/>
+  <text x="870" y="410" text-anchor="middle" font-size="40" font-weight="800" fill="#f8fafc">1.758</text>
+  <text x="870" y="438" text-anchor="middle" font-size="16" fill="#94a3b8" font-family="Consolas, Menlo, monospace">req/s</text>
+  <!-- Barras -->
+  <g font-size="13" font-family="Consolas, Menlo, monospace">
+    <rect x="690" y="478" width="94" height="14" rx="4" fill="#64748b"/><text x="690" y="512" fill="#94a3b8">sem gzip</text>
+    <rect x="806" y="478" width="128" height="14" rx="4" fill="#fdba74"/><text x="806" y="512" fill="#94a3b8">gzip</text>
+    <rect x="956" y="478" width="164" height="14" rx="4" fill="#ea580c"/><text x="956" y="512" fill="#94a3b8">gzip + keep-alive</text>
+  </g>
+</svg>

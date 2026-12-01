@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="920" height="440" rx="16" fill="#ffffff"/>
+
+  <!-- Painel: requisições por segundo (escala: 2000 req/s = 300px) -->
+  <text x="40" y="44" font-size="16" font-weight="bold" fill="#0f172a">Requisições por segundo</text>
+  <text x="40" y="64" font-size="12" fill="#64748b">maior é melhor</text>
+  <g font-size="13">
+    <text x="40" y="108" fill="#334155">Sem compressão</text>
+    <rect x="40" y="116" width="78" height="26" rx="5" fill="#94a3b8"/>
+    <text x="126" y="134" font-weight="bold" fill="#334155">521</text>
+
+    <text x="40" y="176" fill="#334155">Com gzip</text>
+    <rect x="40" y="184" width="106" height="26" rx="5" fill="#fdba74"/>
+    <text x="154" y="202" font-weight="bold" fill="#9a3412">704</text>
+
+    <text x="40" y="244" fill="#334155">Com gzip e keep-alive</text>
+    <rect x="40" y="252" width="264" height="26" rx="5" fill="#ea580c"/>
+    <text x="312" y="270" font-weight="bold" fill="#c2410c">1.758</text>
+  </g>
+  <line x1="40" y1="290" x2="400" y2="290" stroke="#e2e8f0"/>
+  <text x="40" y="306" font-size="11" fill="#94a3b8">0</text>
+  <text x="340" y="306" font-size="11" text-anchor="middle" fill="#94a3b8">2.000</text>
+
+  <!-- Painel: bytes transferidos (escala: 6 MB = 300px) -->
+  <text x="490" y="44" font-size="16" font-weight="bold" fill="#0f172a">Dados transferidos (500 requisições)</text>
+  <text x="490" y="64" font-size="12" fill="#64748b">menor é melhor</text>
+  <g font-size="13">
+    <text x="490" y="108" fill="#334155">Sem compressão</text>
+    <rect x="490" y="116" width="274" height="26" rx="5" fill="#94a3b8"/>
+    <text x="772" y="134" font-weight="bold" fill="#334155">5,47 MB</text>
+
+    <text x="490" y="176" fill="#334155">Com gzip</text>
+    <rect x="490" y="184" width="85" height="26" rx="5" fill="#fdba74"/>
+    <text x="583" y="202" font-weight="bold" fill="#9a3412">1,71 MB</text>
+    <text x="650" y="202" font-size="12" fill="#16a34a" font-weight="bold">−69%</text>
+
+    <text x="490" y="244" fill="#334155">Com gzip e keep-alive</text>
+    <rect x="490" y="252" width="86" height="26" rx="5" fill="#ea580c"/>
+    <text x="584" y="270" font-weight="bold" fill="#c2410c">1,73 MB</text>
+  </g>
+  <line x1="490" y1="290" x2="880" y2="290" stroke="#e2e8f0"/>
+  <text x="490" y="306" font-size="11" fill="#94a3b8">0</text>
+  <text x="790" y="306" font-size="11" text-anchor="middle" fill="#94a3b8">6 MB</text>
+
+  <!-- Tempo médio -->
+  <rect x="40" y="322" width="840" height="34" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="460" y="344" text-anchor="middle" font-size="13" fill="#334155">Tempo médio por requisição: <tspan font-weight="bold">19,2 ms</tspan> → <tspan font-weight="bold" fill="#c2410c">14,2 ms</tspan> → <tspan font-weight="bold" fill="#ea580c">5,7 ms</tspan></text>
+
+  <!-- Legenda -->
+  <rect x="24" y="370" width="872" height="52" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="460" y="392" text-anchor="middle" font-size="12" fill="#475569"><tspan font-family="Consolas, Menlo, monospace">ab -n 500 -c 10</tspan> contra a página padrão do Ubuntu (10.672 bytes), do meu computador até o homelab, pela rede local.</text>
+  <text x="460" y="410" text-anchor="middle" font-size="12" fill="#475569">Apache 2.4.66 com MPM prefork, Ubuntu 26.04, 2 núcleos. Números de um único teste: o que importa é a diferença entre eles.</text>
+</svg>
