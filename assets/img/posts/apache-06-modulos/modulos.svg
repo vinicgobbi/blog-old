@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/>
+    </marker>
+    <marker id="seta-cinza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="920" height="420" rx="16" fill="#ffffff"/>
+
+  <g font-size="14" font-weight="bold" text-anchor="middle">
+    <text x="145" y="36" fill="#1e40af">mods-available/</text>
+    <text x="460" y="36" fill="#9a3412">mods-enabled/</text>
+    <text x="775" y="36" fill="#0f172a">Apache em execução</text>
+  </g>
+
+  <!-- available -->
+  <g font-family="Consolas, Menlo, monospace" font-size="13">
+    <rect x="30" y="52" width="230" height="40" rx="8" fill="#eff6ff" stroke="#93c5fd"/><text x="46" y="77" fill="#1e3a8a">headers.load</text>
+    <rect x="30" y="102" width="230" height="40" rx="8" fill="#eff6ff" stroke="#93c5fd"/><text x="46" y="127" fill="#1e3a8a">deflate.load</text>
+    <rect x="30" y="152" width="230" height="40" rx="8" fill="#eff6ff" stroke="#93c5fd"/><text x="46" y="177" fill="#1e3a8a">deflate.conf</text>
+    <rect x="30" y="202" width="230" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1"/><text x="46" y="227" fill="#64748b">brotli.load</text>
+    <rect x="30" y="252" width="230" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1"/><text x="46" y="277" fill="#64748b">... (140+ arquivos)</text>
+  </g>
+
+  <!-- enabled -->
+  <g font-family="Consolas, Menlo, monospace" font-size="13">
+    <rect x="345" y="52" width="230" height="40" rx="8" fill="#fff7ed" stroke="#fdba74"/><text x="361" y="77" fill="#7c2d12">headers.load</text>
+    <rect x="345" y="102" width="230" height="40" rx="8" fill="#fff7ed" stroke="#fdba74"/><text x="361" y="127" fill="#7c2d12">deflate.load</text>
+    <rect x="345" y="152" width="230" height="40" rx="8" fill="#fff7ed" stroke="#fdba74"/><text x="361" y="177" fill="#7c2d12">deflate.conf</text>
+  </g>
+  <g stroke="#2563eb" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#seta-azul)">
+    <line x1="343" y1="72" x2="264" y2="72"/>
+    <line x1="343" y1="122" x2="264" y2="122"/>
+    <line x1="343" y1="172" x2="264" y2="172"/>
+  </g>
+  <text x="303" y="210" text-anchor="middle" font-size="11" font-style="italic" fill="#2563eb">links criados</text>
+  <text x="303" y="225" text-anchor="middle" font-size="11" font-style="italic" fill="#2563eb">pelo a2enmod</text>
+
+  <!-- conteúdo do .load -->
+  <rect x="330" y="252" width="310" height="64" rx="8" fill="#0f172a"/>
+  <text x="344" y="274" font-family="Consolas, Menlo, monospace" font-size="11" fill="#94a3b8">deflate.load:</text>
+  <text x="344" y="294" font-family="Consolas, Menlo, monospace" font-size="11"><tspan fill="#93c5fd">LoadModule</tspan><tspan fill="#e2e8f0"> deflate_module</tspan></text>
+  <text x="344" y="308" font-family="Consolas, Menlo, monospace" font-size="11" fill="#fdba74">/usr/lib/apache2/modules/mod_deflate.so</text>
+
+  <!-- Apache -->
+  <rect x="660" y="52" width="230" height="264" rx="12" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+  <text x="775" y="80" text-anchor="middle" font-size="13" fill="#475569">apache2.conf inclui</text>
+  <text x="775" y="102" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#0f172a">1. mods-enabled/*.load</text>
+  <text x="775" y="122" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#0f172a">2. mods-enabled/*.conf</text>
+  <line x1="680" y1="138" x2="870" y2="138" stroke="#e2e8f0"/>
+  <text x="775" y="160" text-anchor="middle" font-size="12" fill="#475569">estáticos (sempre ativos):</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="12">
+    <rect x="684" y="170" width="86" height="26" rx="6" fill="#e2e8f0"/><text x="727" y="188" text-anchor="middle" fill="#334155">core</text>
+    <rect x="780" y="170" width="86" height="26" rx="6" fill="#e2e8f0"/><text x="823" y="188" text-anchor="middle" fill="#334155">mod_so</text>
+  </g>
+  <text x="775" y="222" text-anchor="middle" font-size="12" fill="#475569">dinâmicos (carregados):</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="12">
+    <rect x="684" y="232" width="86" height="26" rx="6" fill="#ea580c"/><text x="727" y="250" text-anchor="middle" fill="#ffffff">headers</text>
+    <rect x="780" y="232" width="86" height="26" rx="6" fill="#ea580c"/><text x="823" y="250" text-anchor="middle" fill="#ffffff">deflate</text>
+    <rect x="684" y="268" width="182" height="26" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-dasharray="5 4"/><text x="775" y="286" text-anchor="middle" fill="#94a3b8">brotli (não carregado)</text>
+  </g>
+  <line x1="578" y1="122" x2="656" y2="122" stroke="#ea580c" stroke-width="2.5" marker-end="url(#seta-laranja)"/>
+
+  <!-- Comandos -->
+  <g font-family="Consolas, Menlo, monospace" font-size="13">
+    <rect x="30" y="330" width="420" height="34" rx="8" fill="#0f172a"/>
+    <text x="46" y="352"><tspan fill="#4ade80">$</tspan><tspan fill="#f8fafc"> sudo a2enmod headers</tspan><tspan fill="#64748b">   # cria o link</tspan></text>
+    <rect x="470" y="330" width="420" height="34" rx="8" fill="#0f172a"/>
+    <text x="486" y="352"><tspan fill="#4ade80">$</tspan><tspan fill="#f8fafc"> sudo apache2ctl -M</tspan><tspan fill="#64748b">     # lista o que carregou</tspan></text>
+  </g>
+
+  <!-- Legenda -->
+  <rect x="24" y="376" width="872" height="32" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="460" y="397" text-anchor="middle" font-size="13" fill="#334155">O <tspan font-family="Consolas, Menlo, monospace" font-weight="bold">.load</tspan> carrega o código do módulo; o <tspan font-family="Consolas, Menlo, monospace" font-weight="bold">.conf</tspan>, quando existe, traz a configuração padrão dele.</text>
+</svg>
