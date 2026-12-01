@@ -29,7 +29,7 @@ Os textos partem da minha experiência, então nem sempre vão mostrar a única 
 Se é a sua primeira vez por aqui, estes posts dão uma boa ideia do que esperar:
 
 - [O que é, e como funciona o DNS]({% post_url 2026-11-11-o-que-e-e-como-funciona-o-dns %})
-- [Como migrar para o Linux mudou minha vida e minha forma de pensar]({% post_url 2025-02-13-como-linux-mudou-minha-vida %})
+- [Como migrar para o Linux mudou minha vida e minha forma de pensar]({% post_url 2025-02-14-como-linux-mudou-minha-vida %})
 - [Apps que eu uso para integrar o celular no PC]({% post_url 2024-10-28-apps-que-integram-celular-pc %})
 
 Você também pode navegar por [categorias](/categories/), [tags](/tags/) ou ver [todos os posts](/archives/).
