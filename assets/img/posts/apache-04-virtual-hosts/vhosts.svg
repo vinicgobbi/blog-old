@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/>
+    </marker>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="920" height="400" rx="16" fill="#ffffff"/>
+
+  <!-- Requisições -->
+  <text x="140" y="38" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">Requisições</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="13">
+    <rect x="30" y="60" width="220" height="70" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+    <text x="46" y="88" fill="#475569">GET / HTTP/1.1</text>
+    <text x="46" y="112"><tspan fill="#475569">Host: </tspan><tspan fill="#c2410c" font-weight="bold">blog.homelab.test</tspan></text>
+
+    <rect x="30" y="200" width="220" height="70" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+    <text x="46" y="228" fill="#475569">GET / HTTP/1.1</text>
+    <text x="46" y="252"><tspan fill="#475569">Host: </tspan><tspan fill="#1d4ed8" font-weight="bold">wiki.homelab.test</tspan></text>
+  </g>
+
+  <!-- Até o servidor -->
+  <g fill="none" stroke-width="2.5">
+    <path d="M252 95 C 300 95, 300 165, 344 165" stroke="#ea580c" marker-end="url(#seta-laranja)"/>
+    <path d="M252 235 C 300 235, 300 175, 344 175" stroke="#2563eb" marker-end="url(#seta-azul)"/>
+  </g>
+
+  <!-- Servidor -->
+  <rect x="350" y="70" width="220" height="190" rx="12" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+  <text x="460" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Apache</text>
+  <text x="460" y="120" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" fill="#475569">192.168.15.150:80</text>
+  <rect x="370" y="136" width="180" height="104" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="460" y="160" text-anchor="middle" font-size="12" fill="#475569">lê o cabeçalho Host e</text>
+  <text x="460" y="177" text-anchor="middle" font-size="12" fill="#475569">compara com os</text>
+  <text x="460" y="198" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#0f172a">ServerName</text>
+  <text x="460" y="218" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#0f172a">ServerAlias</text>
+
+  <!-- Até as pastas -->
+  <g fill="none" stroke-width="2.5">
+    <path d="M572 150 C 615 150, 615 95, 654 95" stroke="#ea580c" marker-end="url(#seta-laranja)"/>
+    <path d="M572 185 C 615 185, 615 235, 654 235" stroke="#2563eb" marker-end="url(#seta-azul)"/>
+  </g>
+
+  <!-- Sites -->
+  <text x="775" y="38" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">Virtual Hosts</text>
+  <rect x="660" y="56" width="230" height="80" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="676" y="80" font-size="14" font-weight="bold" fill="#9a3412">blog.homelab.test</text>
+  <text x="676" y="102" font-family="Consolas, Menlo, monospace" font-size="11" fill="#7c2d12">/var/www/</text>
+  <text x="676" y="118" font-family="Consolas, Menlo, monospace" font-size="11" fill="#7c2d12">blog.homelab.test/public</text>
+
+  <rect x="660" y="196" width="230" height="80" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="676" y="220" font-size="14" font-weight="bold" fill="#1e40af">wiki.homelab.test</text>
+  <text x="676" y="242" font-family="Consolas, Menlo, monospace" font-size="11" fill="#1e3a8a">/var/www/</text>
+  <text x="676" y="258" font-family="Consolas, Menlo, monospace" font-size="11" fill="#1e3a8a">wiki.homelab.test/public</text>
+
+  <!-- Legenda -->
+  <rect x="24" y="310" width="872" height="70" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="460" y="338" text-anchor="middle" font-size="13" fill="#334155">As duas requisições chegam no <tspan font-weight="bold">mesmo IP</tspan> e na <tspan font-weight="bold">mesma porta</tspan>.</text>
+  <text x="460" y="360" text-anchor="middle" font-size="13" fill="#334155">O que muda é o cabeçalho <tspan font-family="Consolas, Menlo, monospace" font-weight="bold">Host</tspan>, e é por ele que o Apache escolhe a pasta certa.</text>
+</svg>

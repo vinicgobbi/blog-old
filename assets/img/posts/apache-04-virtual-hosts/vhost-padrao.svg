@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="seta-cinza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/>
+    </marker>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/>
+    </marker>
+  </defs>
+  <rect width="920" height="440" rx="16" fill="#ffffff"/>
+
+  <!-- Requisição -->
+  <rect x="30" y="40" width="210" height="76" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="135" y="68" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">Chega uma requisição</text>
+  <text x="135" y="94" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13"><tspan fill="#475569">Host: </tspan><tspan fill="#7c3aed" font-weight="bold">X</tspan></text>
+
+  <line x1="242" y1="78" x2="300" y2="78" stroke="#475569" stroke-width="2.5" marker-end="url(#seta-cinza)"/>
+
+  <!-- Decisão -->
+  <polygon points="430,18 560,78 430,138 300,78" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="430" y="66" text-anchor="middle" font-size="13" font-weight="bold" fill="#5b21b6">Algum ServerName</text>
+  <text x="430" y="84" text-anchor="middle" font-size="13" font-weight="bold" fill="#5b21b6">ou ServerAlias</text>
+  <text x="430" y="102" text-anchor="middle" font-size="13" font-weight="bold" fill="#5b21b6">é igual a X?</text>
+
+  <!-- Sim -->
+  <line x1="562" y1="78" x2="640" y2="78" stroke="#16a34a" stroke-width="2.5" marker-end="url(#seta-verde)"/>
+  <text x="600" y="68" text-anchor="middle" font-size="13" font-weight="bold" fill="#16a34a">sim</text>
+  <rect x="646" y="40" width="244" height="76" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="768" y="70" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Esse Virtual Host</text>
+  <text x="768" y="92" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">responde</text>
+
+  <!-- Não -->
+  <line x1="430" y1="140" x2="430" y2="196" stroke="#ea580c" stroke-width="2.5" marker-end="url(#seta-laranja)"/>
+  <text x="442" y="174" font-size="13" font-weight="bold" fill="#ea580c">não</text>
+
+  <rect x="250" y="202" width="360" height="160" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="430" y="228" text-anchor="middle" font-size="14" font-weight="bold" fill="#9a3412">Responde o primeiro da lista (default server)</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="13">
+    <rect x="272" y="244" width="316" height="32" rx="6" fill="#ea580c"/>
+    <text x="286" y="265" fill="#ffffff" font-weight="bold">1. 000-default.conf</text>
+    <text x="574" y="265" text-anchor="end" fill="#ffedd5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">← ele!</text>
+    <rect x="272" y="282" width="316" height="32" rx="6" fill="#ffffff" stroke="#fdba74"/>
+    <text x="286" y="303" fill="#7c2d12">2. blog.homelab.test.conf</text>
+    <rect x="272" y="320" width="316" height="32" rx="6" fill="#ffffff" stroke="#fdba74"/>
+    <text x="286" y="341" fill="#7c2d12">3. wiki.homelab.test.conf</text>
+  </g>
+
+  <!-- Notas laterais -->
+  <g font-size="12" fill="#475569">
+    <text x="640" y="240" font-weight="bold" fill="#0f172a">Quando acontece?</text>
+    <text x="640" y="262">• acesso direto pelo IP</text>
+    <text x="640" y="282">• domínio antigo apontando</text>
+    <text x="650" y="298">para o servidor</text>
+    <text x="640" y="318">• robôs varrendo a internet</text>
+    <text x="640" y="338">• erro de digitação no Host</text>
+  </g>
+  <g font-size="12" fill="#475569" text-anchor="end">
+    <text x="230" y="240" font-weight="bold" fill="#0f172a">Por que ele?</text>
+    <text x="230" y="262">os arquivos de</text>
+    <text x="230" y="278">sites-enabled são lidos</text>
+    <text x="230" y="294">em ordem alfabética,</text>
+    <text x="230" y="310">e os zeros garantem</text>
+    <text x="230" y="326">que ele venha antes</text>
+  </g>
+
+  <!-- Legenda -->
+  <rect x="24" y="378" width="872" height="44" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="460" y="405" text-anchor="middle" font-size="13" fill="#334155">O Apache nunca deixa um pedido sem resposta: se nenhum nome combinar, quem atende é o <tspan font-weight="bold" fill="#ea580c">primeiro Virtual Host</tspan>.</text>
+</svg>
