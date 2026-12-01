@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ea580c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#334155"/>
+    </pattern>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="630" fill="url(#fundo)"/>
+  <rect width="1200" height="630" fill="url(#pontos)" opacity="0.6"/>
+  <circle cx="890" cy="330" r="330" fill="url(#brilho)"/>
+  <rect x="0" y="0" width="10" height="630" fill="#ea580c"/>
+
+  <!-- Texto -->
+  <rect x="80" y="130" width="333" height="44" rx="22" fill="#ea580c" fill-opacity="0.15" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="246.5" y="159" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="2" fill="#fdba74">SISTEMAS OPERACIONAIS</text>
+
+  <text x="80" y="275" font-size="68" font-weight="800" fill="#f8fafc">Linux ou</text>
+  <text x="80" y="355" font-size="68" font-weight="800" fill="#fb923c">Windows?</text>
+  <text x="80" y="420" font-size="30" fill="#cbd5e1">na minha opinião</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#64748b">
+    <text x="80" y="555">blog.vinicgobbi.dev.br</text>
+  </g>
+
+  <!-- Ilustração -->
+  <!-- Linux: terminal -->
+  <rect x="610" y="150" width="230" height="170" rx="12" fill="#0b1220" stroke="#4ade80" stroke-width="2.5"/>
+  <rect x="610" y="150" width="230" height="32" rx="12" fill="#1e293b"/>
+  <rect x="610" y="170" width="230" height="12" fill="#1e293b"/>
+  <circle cx="630" cy="166" r="5" fill="#ef4444"/><circle cx="646" cy="166" r="5" fill="#f59e0b"/><circle cx="662" cy="166" r="5" fill="#22c55e"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="16">
+    <text x="628" y="216" fill="#4ade80">$ uname</text>
+    <text x="628" y="242" fill="#cbd5e1">Linux</text>
+    <text x="628" y="268" fill="#4ade80">$ <tspan fill="#cbd5e1">_</tspan></text>
+  </g>
+  <text x="725" y="350" text-anchor="middle" font-size="24" font-weight="bold" fill="#86efac">Linux</text>
+
+  <!-- Windows: janela de desktop -->
+  <rect x="930" y="150" width="230" height="170" rx="12" fill="#f8fafc" stroke="#60a5fa" stroke-width="2.5"/>
+  <line x1="930" y1="182" x2="1160" y2="182" stroke="#cbd5e1" stroke-width="2"/>
+  <g stroke="#64748b" stroke-width="2"><line x1="1106" y1="166" x2="1116" y2="166"/><rect x="1124" y="161" width="10" height="10" fill="none"/><line x1="1142" y1="161" x2="1152" y2="171"/><line x1="1152" y1="161" x2="1142" y2="171"/></g>
+  <g fill="#bfdbfe"><rect x="948" y="198" width="42" height="36" rx="5"/><rect x="1000" y="198" width="42" height="36" rx="5"/><rect x="1052" y="198" width="42" height="36" rx="5"/></g>
+  <rect x="948" y="248" width="194" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="948" y="264" width="150" height="8" rx="4" fill="#e2e8f0"/>
+  <path d="M930 292 H1160 V308 a12 12 0 0 1 -12 12 H942 a12 12 0 0 1 -12 -12 Z" fill="#dbeafe"/>
+  <rect x="930" y="150" width="230" height="170" rx="12" fill="none" stroke="#60a5fa" stroke-width="2.5"/>
+  <rect x="940" y="299" width="14" height="14" rx="3" fill="#2563eb"/>
+  <text x="1045" y="350" text-anchor="middle" font-size="24" font-weight="bold" fill="#93c5fd">Windows</text>
+
+  <!-- VS -->
+  <circle cx="885" cy="235" r="34" fill="#0f172a" stroke="#fb923c" stroke-width="3"/>
+  <text x="885" y="245" text-anchor="middle" font-size="26" font-weight="800" fill="#fb923c">VS</text>
+
+  <!-- Critérios -->
+  <g font-size="17" fill="#cbd5e1">
+    <rect x="610" y="392" width="550" height="118" rx="12" fill="#1e293b" fill-opacity="0.7" stroke="#334155"/>
+    <text x="632" y="424" font-size="13" font-weight="bold" letter-spacing="1.5" fill="#94a3b8">CRITÉRIOS</text>
+    <circle cx="640" cy="456" r="5" fill="#fb923c"/><text x="654" y="462">disponibilidade de software</text>
+    <circle cx="640" cy="488" r="5" fill="#fb923c"/><text x="654" y="494">facilidade de uso</text>
+    <circle cx="900" cy="488" r="5" fill="#fb923c"/><text x="914" y="494">produtividade</text>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ea580c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#334155"/>
+    </pattern>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="630" fill="url(#fundo)"/>
+  <rect width="1200" height="630" fill="url(#pontos)" opacity="0.6"/>
+  <circle cx="880" cy="330" r="330" fill="url(#brilho)"/>
+  <rect x="0" y="0" width="10" height="630" fill="#ea580c"/>
+
+  <!-- Texto -->
+  <rect x="80" y="130" width="148" height="44" rx="22" fill="#ea580c" fill-opacity="0.15" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="154.0" y="159" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="2" fill="#fdba74">PESSOAL</text>
+
+  <text x="80" y="275" font-size="68" font-weight="800" fill="#f8fafc">Como o Linux</text>
+  <text x="80" y="355" font-size="68" font-weight="800" fill="#fb923c">mudou minha vida</text>
+  <text x="80" y="420" font-size="30" fill="#cbd5e1">e a minha forma de pensar</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#64748b">
+    <text x="80" y="555">blog.vinicgobbi.dev.br</text>
+  </g>
+
+  <!-- Ilustração -->
+  <!-- Terminal com a linha do tempo -->
+  <g transform="translate(15 0)">
+  <rect x="700" y="130" width="430" height="370" rx="14" fill="#0b1220" stroke="#475569" stroke-width="2.5"/>
+  <rect x="700" y="130" width="430" height="40" rx="14" fill="#1e293b"/>
+  <rect x="700" y="156" width="430" height="14" fill="#1e293b"/>
+  <circle cx="724" cy="150" r="6" fill="#ef4444"/>
+  <circle cx="744" cy="150" r="6" fill="#f59e0b"/>
+  <circle cx="764" cy="150" r="6" fill="#22c55e"/>
+  <text x="935" y="155" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="14" fill="#94a3b8">vinicius@linux: ~</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17">
+    <text x="724" y="212"><tspan fill="#4ade80">vinicius@linux</tspan><tspan fill="#e2e8f0">:</tspan><tspan fill="#60a5fa">~</tspan><tspan fill="#e2e8f0">$ history</tspan></text>
+    <text x="724" y="252" fill="#64748b">2015</text><text x="784" y="252" fill="#cbd5e1">notebook com Windows 10</text>
+    <text x="724" y="288" fill="#64748b">2020</text><text x="784" y="288" fill="#cbd5e1">curso de Python</text>
+    <text x="724" y="324" fill="#64748b">2020</text><text x="784" y="324" fill="#fdba74">instala o Zorin OS</text>
+    <text x="724" y="360" fill="#64748b"> ...</text><text x="784" y="360" fill="#cbd5e1">migra pro Pop!_OS</text>
+    <text x="724" y="396" fill="#64748b"> ...</text><text x="784" y="396" fill="#cbd5e1">Ciência da Computação</text>
+    <text x="724" y="444"><tspan fill="#4ade80">vinicius@linux</tspan><tspan fill="#e2e8f0">:</tspan><tspan fill="#60a5fa">~</tspan><tspan fill="#e2e8f0">$ </tspan></text>
+  </g>
+  <rect x="904" y="429" width="11" height="19" fill="#fb923c"/>
+  </g>
+</svg>

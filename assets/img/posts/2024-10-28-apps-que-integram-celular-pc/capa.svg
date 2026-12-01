@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ea580c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#334155"/>
+    </pattern>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="630" fill="url(#fundo)"/>
+  <rect width="1200" height="630" fill="url(#pontos)" opacity="0.6"/>
+  <circle cx="900" cy="330" r="330" fill="url(#brilho)"/>
+  <rect x="0" y="0" width="10" height="630" fill="#ea580c"/>
+
+  <!-- Texto -->
+  <rect x="80" y="130" width="201" height="44" rx="22" fill="#ea580c" fill-opacity="0.15" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="180.5" y="159" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="2" fill="#fdba74">APLICATIVOS</text>
+
+  <text x="80" y="275" font-size="68" font-weight="800" fill="#f8fafc">Integrando o</text>
+  <text x="80" y="355" font-size="68" font-weight="800" fill="#fb923c">celular no PC</text>
+  <text x="80" y="420" font-size="30" fill="#cbd5e1">os apps que eu uso para isso</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#64748b">
+    <text x="80" y="555">blog.vinicgobbi.dev.br</text>
+  </g>
+
+  <!-- Ilustração -->
+  <!-- Celular -->
+  <rect x="640" y="180" width="150" height="290" rx="24" fill="#1e293b" stroke="#64748b" stroke-width="3"/>
+  <rect x="654" y="208" width="122" height="232" rx="6" fill="#0b1220"/>
+  <rect x="695" y="190" width="40" height="6" rx="3" fill="#475569"/>
+  <!-- notificação no celular -->
+  <rect x="664" y="222" width="102" height="40" rx="8" fill="#334155"/>
+  <circle cx="681" cy="242" r="8" fill="#fb923c"/>
+  <rect x="696" y="234" width="60" height="6" rx="3" fill="#94a3b8"/>
+  <rect x="696" y="246" width="40" height="6" rx="3" fill="#64748b"/>
+  <g fill="#1e293b" stroke="#475569" stroke-width="1.5">
+    <rect x="664" y="276" width="46" height="46" rx="10"/><rect x="720" y="276" width="46" height="46" rx="10"/>
+    <rect x="664" y="332" width="46" height="46" rx="10"/><rect x="720" y="332" width="46" height="46" rx="10"/>
+  </g>
+
+  <!-- Notebook -->
+  <rect x="900" y="200" width="250" height="170" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="3"/>
+  <rect x="914" y="214" width="222" height="142" rx="4" fill="#0b1220"/>
+  <path d="M870 382 L1180 382 L1162 404 L888 404 Z" fill="#334155" stroke="#64748b" stroke-width="2"/>
+  <rect x="1000" y="384" width="50" height="6" rx="3" fill="#1e293b"/>
+  <!-- notificação espelhada no PC -->
+  <rect x="1006" y="226" width="118" height="44" rx="8" fill="#334155" stroke="#fb923c" stroke-width="1.5"/>
+  <circle cx="1024" cy="248" r="8" fill="#fb923c"/>
+  <rect x="1040" y="240" width="70" height="6" rx="3" fill="#94a3b8"/>
+  <rect x="1040" y="252" width="46" height="6" rx="3" fill="#64748b"/>
+  <!-- arquivo recebido -->
+  <path d="M930 296 h36 l14 14 v38 h-50 z" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <path d="M966 296 v14 h14" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="938" y="322" width="32" height="5" rx="2" fill="#cbd5e1"/>
+  <rect x="938" y="332" width="24" height="5" rx="2" fill="#cbd5e1"/>
+
+  <!-- Sincronização -->
+  <line x1="800" y1="270" x2="890" y2="270" stroke="#fb923c" stroke-width="3" marker-end="url(#seta-laranja)"/>
+  <line x1="890" y1="320" x2="800" y2="320" stroke="#60a5fa" stroke-width="3" marker-end="url(#seta-azul)"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="13" text-anchor="middle">
+    <text x="845" y="258" fill="#fdba74">notificações</text>
+    <text x="845" y="344" fill="#93c5fd">arquivos</text>
+  </g>
+</svg>

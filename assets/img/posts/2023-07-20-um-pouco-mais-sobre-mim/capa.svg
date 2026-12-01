@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ea580c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#334155"/>
+    </pattern>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="630" fill="url(#fundo)"/>
+  <rect width="1200" height="630" fill="url(#pontos)" opacity="0.6"/>
+  <circle cx="880" cy="330" r="330" fill="url(#brilho)"/>
+  <rect x="0" y="0" width="10" height="630" fill="#ea580c"/>
+
+  <!-- Texto -->
+  <rect x="80" y="130" width="214" height="44" rx="22" fill="#ea580c" fill-opacity="0.15" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="187.0" y="159" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="2" fill="#fdba74">APRESENTAÇÃO</text>
+
+  <text x="80" y="275" font-size="68" font-weight="800" fill="#f8fafc">Um pouco mais</text>
+  <text x="80" y="355" font-size="68" font-weight="800" fill="#fb923c">sobre mim</text>
+  <text x="80" y="420" font-size="30" fill="#cbd5e1">quem sou e do que eu gosto</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#64748b">
+    <text x="80" y="555">blog.vinicgobbi.dev.br</text>
+  </g>
+
+  <!-- Ilustração -->
+  <!-- Cartão de perfil -->
+  <rect x="660" y="120" width="440" height="390" rx="20" fill="#1e293b" stroke="#475569" stroke-width="2.5"/>
+  <rect x="660" y="120" width="440" height="110" rx="20" fill="#ea580c" fill-opacity="0.25"/>
+  <rect x="660" y="200" width="440" height="30" fill="#1e293b"/>
+  <rect x="660" y="120" width="440" height="390" rx="20" fill="none" stroke="#475569" stroke-width="2.5"/>
+
+  <!-- Avatar -->
+  <circle cx="760" cy="215" r="62" fill="#0f172a" stroke="#fb923c" stroke-width="4"/>
+  <circle cx="760" cy="198" r="22" fill="#fdba74"/>
+  <path d="M722 258 c4 -26 20 -36 38 -36 c18 0 34 10 38 36 z" fill="#fdba74"/>
+
+  <text x="840" y="230" font-size="30" font-weight="800" fill="#f8fafc">Vinícius</text>
+  <text x="840" y="256" font-size="16" fill="#94a3b8">estudante e entusiasta</text>
+
+  <!-- Interesses -->
+  <text x="692" y="318" font-size="13" font-weight="bold" letter-spacing="1.5" fill="#94a3b8">INTERESSES</text>
+  <g font-size="16" font-weight="bold" text-anchor="middle">
+    <rect x="692" y="334" width="128" height="36" rx="18" fill="#fb923c" fill-opacity="0.15" stroke="#fb923c"/>
+    <text x="756" y="358" fill="#fdba74">tecnologia</text>
+    <rect x="832" y="334" width="136" height="36" rx="18" fill="#60a5fa" fill-opacity="0.15" stroke="#60a5fa"/>
+    <text x="900" y="358" fill="#93c5fd">programação</text>
+    <rect x="980" y="334" width="88" height="36" rx="18" fill="#4ade80" fill-opacity="0.15" stroke="#4ade80"/>
+    <text x="1024" y="358" fill="#86efac">Linux</text>
+    <rect x="692" y="382" width="108" height="36" rx="18" fill="#c084fc" fill-opacity="0.15" stroke="#c084fc"/>
+    <text x="746" y="406" fill="#d8b4fe">música</text>
+    <rect x="812" y="382" width="210" height="36" rx="18" fill="#f87171" fill-opacity="0.15" stroke="#f87171"/>
+    <text x="917" y="406" fill="#fca5a5">resolver problemas</text>
+  </g>
+
+  <!-- Música tocando -->
+  <rect x="692" y="440" width="376" height="44" rx="10" fill="#0f172a"/>
+  <path d="M712 452 v20 l16 -10 z" fill="#fb923c"/>
+  <rect x="742" y="460" width="300" height="5" rx="2.5" fill="#334155"/>
+  <rect x="742" y="460" width="130" height="5" rx="2.5" fill="#fb923c"/>
+  <circle cx="872" cy="462.5" r="7" fill="#fdba74"/>
+</svg>

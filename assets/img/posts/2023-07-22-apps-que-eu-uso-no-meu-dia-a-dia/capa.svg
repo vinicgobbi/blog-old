@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ea580c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#334155"/>
+    </pattern>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="630" fill="url(#fundo)"/>
+  <rect width="1200" height="630" fill="url(#pontos)" opacity="0.6"/>
+  <circle cx="900" cy="330" r="330" fill="url(#brilho)"/>
+  <rect x="0" y="0" width="10" height="630" fill="#ea580c"/>
+
+  <!-- Texto -->
+  <rect x="80" y="130" width="201" height="44" rx="22" fill="#ea580c" fill-opacity="0.15" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="180.5" y="159" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="2" fill="#fdba74">APLICATIVOS</text>
+
+  <text x="80" y="275" font-size="68" font-weight="800" fill="#f8fafc">Apps que eu uso</text>
+  <text x="80" y="355" font-size="68" font-weight="800" fill="#fb923c">no dia a dia</text>
+  <text x="80" y="420" font-size="30" fill="#cbd5e1">ferramentas que valem a pena</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#64748b">
+    <text x="80" y="555">blog.vinicgobbi.dev.br</text>
+  </g>
+
+  <!-- Ilustração -->
+  <!-- Grade de aplicativos -->
+  <g transform="translate(700 125) scale(0.9) translate(-645 -115)">
+  <g>
+    <rect x="645" y="115" width="210" height="160" rx="18" fill="#1e293b" stroke="#4ade80" stroke-width="2"/>
+    <rect x="660" y="148" width="40" height="64" rx="7" fill="none" stroke="#4ade80" stroke-width="3"/>
+    <rect x="770" y="152" width="70" height="48" rx="5" fill="none" stroke="#4ade80" stroke-width="3"/>
+    <line x1="764" y1="212" x2="846" y2="212" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+    <line x1="710" y1="172" x2="758" y2="172" stroke="#4ade80" stroke-width="2.5" marker-end="url(#seta-verde)"/>
+    <line x1="758" y1="190" x2="710" y2="190" stroke="#4ade80" stroke-width="2.5" marker-end="url(#seta-verde)"/>
+    <text x="750" y="255" text-anchor="middle" font-size="17" font-weight="bold" fill="#e2e8f0">LocalSend</text>
+  </g>
+  <g>
+    <rect x="920" y="115" width="210" height="160" rx="18" fill="#1e293b" stroke="#60a5fa" stroke-width="2"/>
+    <path d="M990 140 h48 l18 18 v62 h-66 z" fill="none" stroke="#60a5fa" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M1038 140 v18 h18" fill="none" stroke="#60a5fa" stroke-width="3"/>
+    <g stroke="#60a5fa" stroke-width="3" stroke-linecap="round">
+      <line x1="1002" y1="178" x2="1044" y2="178"/><line x1="1002" y1="192" x2="1044" y2="192"/><line x1="1002" y1="206" x2="1030" y2="206"/>
+    </g>
+    <text x="1025" y="255" text-anchor="middle" font-size="17" font-weight="bold" fill="#e2e8f0">OnlyOffice</text>
+  </g>
+  <g>
+    <rect x="645" y="305" width="210" height="160" rx="18" fill="#1e293b" stroke="#c084fc" stroke-width="2"/>
+    <path d="M720 340 l30 -12 l30 12 v24 c0 20 -14 32 -30 38 c-16 -6 -30 -18 -30 -38 z" fill="none" stroke="#c084fc" stroke-width="3" stroke-linejoin="round"/>
+    <text x="750" y="372" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="bold" fill="#d8b4fe">2FA</text>
+
+    <text x="750" y="445" text-anchor="middle" font-size="17" font-weight="bold" fill="#e2e8f0">Authy</text>
+  </g>
+  <g>
+    <rect x="920" y="305" width="210" height="160" rx="18" fill="#1e293b" stroke="#fb923c" stroke-width="2"/>
+    <rect x="985" y="335" width="80" height="58" rx="4" fill="#fb923c" fill-opacity="0.15" stroke="#fb923c" stroke-width="2.5" stroke-dasharray="7 5"/>
+    <g fill="#fb923c"><rect x="980" y="330" width="10" height="10"/><rect x="1060" y="330" width="10" height="10"/><rect x="980" y="388" width="10" height="10"/><rect x="1060" y="388" width="10" height="10"/></g>
+    <path d="M1072 372 l18 6 l-8 3 l6 9 l-4 3 l-6 -9 l-6 6 z" fill="#f8fafc"/>
+    <text x="1025" y="445" text-anchor="middle" font-size="17" font-weight="bold" fill="#e2e8f0">Flameshot</text>
+  </g>
+  </g>
+</svg>

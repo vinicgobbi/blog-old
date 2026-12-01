@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ea580c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#334155"/>
+    </pattern>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="630" fill="url(#fundo)"/>
+  <rect width="1200" height="630" fill="url(#pontos)" opacity="0.6"/>
+  <circle cx="980" cy="330" r="330" fill="url(#brilho)"/>
+  <rect x="0" y="0" width="10" height="630" fill="#ea580c"/>
+
+  <!-- Texto -->
+  <rect x="80" y="130" width="122" height="44" rx="22" fill="#ea580c" fill-opacity="0.15" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="141.0" y="159" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="2" fill="#fdba74">REDES</text>
+
+  <text x="80" y="275" font-size="68" font-weight="800" fill="#f8fafc">O que é, e como</text>
+  <text x="80" y="355" font-size="68" font-weight="800" fill="#fb923c">funciona o DNS</text>
+  <text x="80" y="420" font-size="30" fill="#cbd5e1">o catálogo de endereços da internet</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#64748b">
+    <text x="80" y="555">blog.vinicgobbi.dev.br</text>
+  </g>
+
+  <!-- Ilustração -->
+  <!-- Hierarquia: raiz → TLD → domínio -->
+  <g font-family="Consolas, Menlo, monospace" text-anchor="middle">
+    <rect x="910" y="120" width="120" height="50" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+    <text x="970" y="152" font-size="22" font-weight="bold" fill="#e2e8f0">.</text>
+    <text x="1046" y="150" text-anchor="start" font-size="13" fill="#64748b">raiz</text>
+
+    <rect x="910" y="220" width="120" height="50" rx="10" fill="#1e293b" stroke="#60a5fa" stroke-width="2"/>
+    <text x="970" y="251" font-size="19" font-weight="bold" fill="#93c5fd">.br</text>
+    <text x="1046" y="250" text-anchor="start" font-size="13" fill="#64748b">TLD</text>
+
+    <rect x="890" y="320" width="160" height="50" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>
+    <text x="970" y="351" font-size="19" font-weight="bold" fill="#c4b5fd">dev.br</text>
+
+    <rect x="850" y="420" width="240" height="54" rx="10" fill="#1e293b" stroke="#fb923c" stroke-width="2.5"/>
+    <text x="970" y="453" font-size="18" font-weight="bold" fill="#fdba74">vinicgobbi.dev.br</text>
+  </g>
+  <g stroke="#475569" stroke-width="2.5">
+    <line x1="970" y1="172" x2="970" y2="218"/>
+    <line x1="970" y1="272" x2="970" y2="318"/>
+    <line x1="970" y1="372" x2="970" y2="418"/>
+  </g>
+
+  <!-- Navegador perguntando -->
+  <rect x="650" y="250" width="150" height="110" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="650" y1="272" x2="800" y2="272" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="664" cy="261" r="4" fill="#ef4444"/>
+  <circle cx="677" cy="261" r="4" fill="#f59e0b"/>
+  <circle cx="690" cy="261" r="4" fill="#22c55e"/>
+  <text x="725" y="310" text-anchor="middle" font-size="40" font-weight="800" fill="#ea580c">?</text>
+  <rect x="666" y="326" width="118" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="666" y="342" width="84" height="8" rx="4" fill="#e2e8f0"/>
+
+  <!-- Pergunta e resposta -->
+  <path d="M806 280 C 840 280, 850 190, 902 150" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#seta-azul)"/>
+  <path d="M846 448 C 790 448, 770 400, 760 366" fill="none" stroke="#4ade80" stroke-width="2.5" marker-end="url(#seta-verde)"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="14">
+    <text x="770" y="196" fill="#93c5fd">onde fica?</text>
+    <text x="650" y="420" fill="#86efac">A 203.0.113.10</text>
+  </g>
+</svg>
