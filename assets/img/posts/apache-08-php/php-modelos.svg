@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="seta-roxa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect width="920" height="470" rx="16" fill="#ffffff"/>
+
+  <!-- CGI -->
+  <rect x="20" y="20" width="280" height="360" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="160" y="50" text-anchor="middle" font-size="17" font-weight="bold" fill="#334155">CGI</text>
+  <text x="160" y="70" text-anchor="middle" font-size="12" fill="#475569">um processo novo por pedido</text>
+  <rect x="45" y="90" width="230" height="64" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+  <text x="160" y="127" text-anchor="middle" font-size="14" font-weight="bold" fill="#9a3412">Apache</text>
+  <g stroke="#7c3aed" stroke-width="2" marker-end="url(#seta-roxa)">
+    <line x1="100" y1="156" x2="100" y2="196"/><line x1="160" y1="156" x2="160" y2="196"/><line x1="220" y1="156" x2="220" y2="196"/>
+  </g>
+  <g font-family="Consolas, Menlo, monospace" font-size="12" text-anchor="middle">
+    <rect x="74" y="200" width="52" height="40" rx="8" fill="#ede9fe" stroke="#a78bfa" stroke-dasharray="5 4"/><text x="100" y="225" fill="#5b21b6">php</text>
+    <rect x="134" y="200" width="52" height="40" rx="8" fill="#ede9fe" stroke="#a78bfa" stroke-dasharray="5 4"/><text x="160" y="225" fill="#5b21b6">php</text>
+    <rect x="194" y="200" width="52" height="40" rx="8" fill="#ede9fe" stroke="#a78bfa" stroke-dasharray="5 4"/><text x="220" y="225" fill="#5b21b6">php</text>
+  </g>
+  <text x="160" y="262" text-anchor="middle" font-size="12" font-style="italic" fill="#64748b">nasce, responde e morre</text>
+  <g font-size="12" fill="#334155">
+    <text x="40" y="300">+ isolado e simples</text>
+    <text x="40" y="322" fill="#b91c1c">– muito lento: um processo</text>
+    <text x="52" y="338" fill="#b91c1c">inteiro a cada pedido</text>
+  </g>
+
+  <!-- mod_php -->
+  <rect x="320" y="20" width="280" height="360" rx="12" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="460" y="50" text-anchor="middle" font-size="17" font-weight="bold" fill="#9a3412">mod_php</text>
+  <text x="460" y="70" text-anchor="middle" font-size="12" fill="#9a3412">o PHP dentro de cada processo</text>
+  <g font-size="12" text-anchor="middle">
+    <rect x="345" y="90" width="230" height="40" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+    <text x="420" y="115" fill="#9a3412">apache2 (prefork)</text>
+    <rect x="490" y="96" width="76" height="28" rx="6" fill="#ede9fe" stroke="#a78bfa"/><text x="528" y="115" fill="#5b21b6">PHP</text>
+    <rect x="345" y="140" width="230" height="40" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+    <text x="420" y="165" fill="#9a3412">apache2 (prefork)</text>
+    <rect x="490" y="146" width="76" height="28" rx="6" fill="#ede9fe" stroke="#a78bfa"/><text x="528" y="165" fill="#5b21b6">PHP</text>
+    <rect x="345" y="190" width="230" height="40" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+    <text x="420" y="215" fill="#9a3412">apache2 (prefork)</text>
+    <rect x="490" y="196" width="76" height="28" rx="6" fill="#ede9fe" stroke="#a78bfa"/><text x="528" y="215" fill="#5b21b6">PHP</text>
+  </g>
+  <text x="460" y="256" text-anchor="middle" font-size="12" font-style="italic" fill="#9a3412">até quem serve um .png carrega o PHP</text>
+  <g font-size="12" fill="#7c2d12">
+    <text x="340" y="300">+ rápido, sem comunicação extra</text>
+    <text x="340" y="322" fill="#b91c1c">– preso ao MPM prefork</text>
+    <text x="340" y="344" fill="#b91c1c">– mais memória por processo</text>
+    <text x="340" y="366" fill="#b91c1c">– sem HTTP/2</text>
+  </g>
+
+  <!-- PHP-FPM -->
+  <rect x="620" y="20" width="280" height="360" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="760" y="50" text-anchor="middle" font-size="17" font-weight="bold" fill="#166534">PHP-FPM ✓</text>
+  <text x="760" y="70" text-anchor="middle" font-size="12" fill="#166534">o PHP como um serviço separado</text>
+  <rect x="645" y="90" width="230" height="56" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+  <text x="760" y="114" text-anchor="middle" font-size="14" font-weight="bold" fill="#9a3412">Apache (event)</text>
+  <text x="760" y="134" text-anchor="middle" font-size="11" fill="#9a3412">.css e .png servidos direto</text>
+  <line x1="760" y1="148" x2="760" y2="184" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#seta-roxa)"/>
+  <text x="770" y="171" font-family="Consolas, Menlo, monospace" font-size="11" fill="#6d28d9">só .php</text><text x="750" y="171" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="11" fill="#6d28d9">socket</text>
+  <rect x="645" y="188" width="230" height="74" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="760" y="208" text-anchor="middle" font-size="13" font-weight="bold" fill="#5b21b6">pool php8.5-fpm</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="11" text-anchor="middle">
+    <rect x="660" y="220" width="60" height="30" rx="6" fill="#ffffff" stroke="#a78bfa"/><text x="690" y="239" fill="#5b21b6">worker</text>
+    <rect x="730" y="220" width="60" height="30" rx="6" fill="#ffffff" stroke="#a78bfa"/><text x="760" y="239" fill="#5b21b6">worker</text>
+    <rect x="800" y="220" width="60" height="30" rx="6" fill="#ffffff" stroke="#a78bfa"/><text x="830" y="239" fill="#5b21b6">worker</text>
+  </g>
+  <g font-size="12" fill="#14532d">
+    <text x="640" y="300">+ Apache leve, com MPM event</text>
+    <text x="640" y="322">+ um pool (e usuário) por site</text>
+    <text x="640" y="344">+ reinicia um sem o outro</text>
+    <text x="640" y="366" fill="#a16207">– um serviço a mais para cuidar</text>
+  </g>
+
+  <!-- Legenda -->
+  <rect x="24" y="396" width="872" height="56" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="460" y="420" text-anchor="middle" font-size="13" fill="#334155">No Ubuntu, <tspan font-family="Consolas, Menlo, monospace" font-weight="bold">apt install php</tspan> instala o <tspan font-weight="bold" fill="#ea580c">mod_php</tspan> e troca o MPM para o prefork sem avisar.</text>
+  <text x="460" y="440" text-anchor="middle" font-size="13" fill="#334155">O recomendado hoje é o <tspan font-weight="bold" fill="#16a34a">PHP-FPM</tspan>: instale o <tspan font-family="Consolas, Menlo, monospace" font-weight="bold">php8.5-fpm</tspan> e use o MPM event.</text>
+</svg>

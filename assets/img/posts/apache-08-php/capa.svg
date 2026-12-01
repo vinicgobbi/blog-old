@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ea580c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#334155"/>
+    </pattern>
+    <linearGradient id="unidade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="630" fill="url(#fundo)"/>
+  <rect width="1200" height="630" fill="url(#pontos)" opacity="0.6"/>
+  <circle cx="900" cy="320" r="340" fill="url(#brilho)"/>
+  <rect x="0" y="0" width="10" height="630" fill="#ea580c"/>
+
+  <!-- Texto -->
+  <rect x="80" y="130" width="250" height="44" rx="22" fill="#ea580c" fill-opacity="0.15" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="205.0" y="159" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="2" fill="#fdba74">SÉRIE APACHE · #8</text>
+
+  <text x="80" y="275" font-size="68" font-weight="800" fill="#f8fafc">Apache</text>
+  <text x="80" y="355" font-size="68" font-weight="800" fill="#fb923c">com PHP</text>
+  <text x="80" y="420" font-size="30" fill="#cbd5e1">mod_php × PHP-FPM e Laravel</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#64748b">
+    <text x="80" y="555">blog.vinicgobbi.dev.br</text>
+  </g>
+
+  <!-- Ilustração -->
+  <!-- Apache -->
+  <rect x="620" y="200" width="190" height="200" rx="16" fill="#0b1220" stroke="#fb923c" stroke-width="3"/>
+  <text x="715" y="246" text-anchor="middle" font-size="22" font-weight="800" fill="#fdba74">Apache</text>
+  <text x="715" y="270" text-anchor="middle" font-size="14" fill="#94a3b8" font-family="Consolas, Menlo, monospace">mpm_event</text>
+  <rect x="644" y="292" width="142" height="30" rx="8" fill="#1e293b" stroke="#475569"/>
+  <text x="715" y="312" text-anchor="middle" font-size="13" fill="#cbd5e1" font-family="Consolas, Menlo, monospace">.css .png .js</text>
+  <rect x="644" y="334" width="142" height="30" rx="8" fill="#1e293b" stroke="#a78bfa"/>
+  <text x="715" y="354" text-anchor="middle" font-size="13" fill="#c4b5fd" font-family="Consolas, Menlo, monospace">.php →</text>
+
+  <!-- Socket -->
+  <line x1="812" y1="349" x2="900" y2="349" stroke="#a78bfa" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#seta-azul)"/>
+  <text x="856" y="336" text-anchor="middle" font-size="12" fill="#c4b5fd" font-family="Consolas, Menlo, monospace">socket</text>
+
+  <!-- PHP-FPM -->
+  <rect x="908" y="150" width="212" height="300" rx="16" fill="#1e1b4b" stroke="#8b5cf6" stroke-width="3"/>
+  <text x="1014" y="196" text-anchor="middle" font-size="24" font-weight="800" fill="#c4b5fd">PHP-FPM</text>
+  <text x="1014" y="220" text-anchor="middle" font-size="14" fill="#a5b4fc" font-family="Consolas, Menlo, monospace">pool www</text>
+  <rect x="932" y="242" width="164" height="34" rx="8" fill="#312e81" stroke="#818cf8"/><circle cx="952" cy="259" r="5" fill="#4ade80"/><text x="968" y="264" font-size="14" fill="#e0e7ff" font-family="Consolas, Menlo, monospace">php-fpm: worker</text>
+  <rect x="932" y="288" width="164" height="34" rx="8" fill="#312e81" stroke="#818cf8"/><circle cx="952" cy="305" r="5" fill="#4ade80"/><text x="968" y="310" font-size="14" fill="#e0e7ff" font-family="Consolas, Menlo, monospace">php-fpm: worker</text>
+  <rect x="932" y="334" width="164" height="34" rx="8" fill="#312e81" stroke="#818cf8"/><circle cx="952" cy="351" r="5" fill="#4ade80"/><text x="968" y="356" font-size="14" fill="#e0e7ff" font-family="Consolas, Menlo, monospace">php-fpm: worker</text>
+  <rect x="932" y="380" width="164" height="34" rx="8" fill="#312e81" stroke="#818cf8"/><circle cx="952" cy="397" r="5" fill="#64748b"/><text x="968" y="402" font-size="14" fill="#e0e7ff" font-family="Consolas, Menlo, monospace">php-fpm: worker</text>
+  <text x="1014" y="490" text-anchor="middle" font-size="15" fill="#94a3b8" font-family="Consolas, Menlo, monospace">php8.5-fpm</text>
+</svg>
