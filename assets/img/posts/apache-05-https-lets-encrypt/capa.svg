@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ea580c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#334155"/>
+    </pattern>
+    <linearGradient id="unidade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="630" fill="url(#fundo)"/>
+  <rect width="1200" height="630" fill="url(#pontos)" opacity="0.6"/>
+  <circle cx="900" cy="320" r="340" fill="url(#brilho)"/>
+  <rect x="0" y="0" width="10" height="630" fill="#ea580c"/>
+
+  <!-- Texto -->
+  <rect x="80" y="130" width="250" height="44" rx="22" fill="#ea580c" fill-opacity="0.15" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="205.0" y="159" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="2" fill="#fdba74">SÉRIE APACHE · #5</text>
+
+  <text x="80" y="275" font-size="68" font-weight="800" fill="#f8fafc">HTTPS com</text>
+  <text x="80" y="355" font-size="68" font-weight="800" fill="#fb923c">Let&#39;s Encrypt</text>
+  <text x="80" y="420" font-size="30" fill="#cbd5e1">certificado grátis e automático</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#64748b">
+    <text x="80" y="555">blog.vinicgobbi.dev.br</text>
+  </g>
+
+  <!-- Ilustração -->
+  <!-- Navegador com cadeado -->
+  <rect x="620" y="150" width="500" height="330" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="644" cy="174" r="6" fill="#ef4444"/><circle cx="664" cy="174" r="6" fill="#f59e0b"/><circle cx="684" cy="174" r="6" fill="#22c55e"/>
+  <rect x="636" y="196" width="468" height="40" rx="20" fill="#e2e8f0"/>
+  <g transform="translate(656 204)">
+    <rect x="0" y="9" width="16" height="13" rx="2" fill="#16a34a"/>
+    <path d="M3 9 v-3 a5 5 0 0 1 10 0 v3" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+  </g>
+  <text x="682" y="222" font-size="17" font-family="Consolas, Menlo, monospace"><tspan fill="#16a34a" font-weight="bold">https://</tspan><tspan fill="#0f172a">wiki.vinicgobbi.dev.br</tspan></text>
+  <rect x="660" y="262" width="180" height="14" rx="6" fill="#cbd5e1"/>
+  <rect x="660" y="290" width="400" height="9" rx="4" fill="#e2e8f0"/>
+  <rect x="660" y="308" width="370" height="9" rx="4" fill="#e2e8f0"/>
+  <rect x="660" y="326" width="390" height="9" rx="4" fill="#e2e8f0"/>
+  <rect x="660" y="344" width="250" height="9" rx="4" fill="#e2e8f0"/>
+
+  <!-- Certificado -->
+  <g transform="rotate(-4 960 420)">
+    <rect x="850" y="340" width="230" height="150" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="3"/>
+    <rect x="862" y="352" width="206" height="126" rx="6" fill="none" stroke="#fdba74" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="965" y="386" text-anchor="middle" font-size="16" font-weight="800" fill="#9a3412" letter-spacing="1">CERTIFICADO</text>
+    <rect x="890" y="400" width="150" height="7" rx="3" fill="#fdba74"/>
+    <rect x="905" y="414" width="120" height="7" rx="3" fill="#fed7aa"/>
+    <circle cx="1030" cy="452" r="18" fill="#ea580c"/>
+    <path d="M1021 452 l6 6 l11 -12" fill="none" stroke="#fff7ed" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="890" y="458" font-size="13" fill="#9a3412" font-family="Consolas, Menlo, monospace">Let's Encrypt</text>
+  </g>
+</svg>
