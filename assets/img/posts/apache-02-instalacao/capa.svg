@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ea580c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#334155"/>
+    </pattern>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="630" fill="url(#fundo)"/>
+  <rect width="1200" height="630" fill="url(#pontos)" opacity="0.6"/>
+  <circle cx="900" cy="320" r="340" fill="url(#brilho)"/>
+  <rect x="0" y="0" width="10" height="630" fill="#ea580c"/>
+
+  <!-- Texto -->
+  <rect x="80" y="130" width="250" height="44" rx="22" fill="#ea580c" fill-opacity="0.15" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="205" y="159" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="2" fill="#fdba74">SÉRIE APACHE · #2</text>
+
+  <text x="80" y="275" font-size="68" font-weight="800" fill="#f8fafc">Instalando</text>
+  <text x="80" y="355" font-size="68" font-weight="800" fill="#fb923c">o Apache</text>
+  <text x="80" y="420" font-size="30" fill="#cbd5e1">e o primeiro contato</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#64748b">
+    <text x="80" y="555">blog.vinicgobbi.dev.br</text>
+  </g>
+
+  <!-- Terminal -->
+  <rect x="610" y="130" width="510" height="380" rx="14" fill="#0b1220" stroke="#475569" stroke-width="2"/>
+  <path d="M610 144 a14 14 0 0 1 14 -14 h482 a14 14 0 0 1 14 14 v26 h-510 z" fill="#1e293b"/>
+  <line x1="610" y1="170" x2="1120" y2="170" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="634" cy="150" r="6" fill="#ef4444"/>
+  <circle cx="654" cy="150" r="6" fill="#f59e0b"/>
+  <circle cx="674" cy="150" r="6" fill="#22c55e"/>
+  <text x="865" y="156" text-anchor="middle" font-size="14" fill="#94a3b8" font-family="Consolas, Menlo, monospace">vinicius@homelab: ~</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17">
+    <text x="636" y="212"><tspan fill="#4ade80">$</tspan><tspan fill="#f8fafc"> sudo apt install apache2</tspan></text>
+    <text x="636" y="240" fill="#64748b">Setting up apache2 ...</text>
+
+    <text x="636" y="284"><tspan fill="#4ade80">$</tspan><tspan fill="#f8fafc"> systemctl status apache2</tspan></text>
+    <text x="636" y="312"><tspan fill="#4ade80">●</tspan><tspan fill="#cbd5e1"> Active: </tspan><tspan fill="#4ade80" font-weight="bold">active (running)</tspan></text>
+
+    <text x="636" y="356"><tspan fill="#4ade80">$</tspan><tspan fill="#f8fafc"> curl -I http://192.168.15.150</tspan></text>
+    <text x="636" y="384" fill="#fdba74" font-weight="bold">HTTP/1.1 200 OK</text>
+    <text x="636" y="412" fill="#94a3b8">Server: Apache/2.4.66 (Ubuntu)</text>
+
+    <text x="636" y="456"><tspan fill="#4ade80">$</tspan><tspan fill="#f8fafc"> </tspan></text>
+    <rect x="660" y="442" width="11" height="19" fill="#fb923c"/>
+  </g>
+
+  <!-- Selo "It works!" -->
+  <g transform="rotate(-6 1040 520)">
+    <rect x="950" y="490" width="180" height="56" rx="12" fill="#ea580c" stroke="#fdba74" stroke-width="2"/>
+    <text x="1040" y="527" text-anchor="middle" font-size="26" font-weight="800" fill="#fff7ed">It works!</text>
+  </g>
+</svg>

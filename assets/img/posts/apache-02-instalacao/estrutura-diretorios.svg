@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="920" height="460" rx="16" fill="#ffffff"/>
+
+  <!-- Configuração -->
+  <rect x="20" y="20" width="300" height="350" rx="12" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="170" y="52" text-anchor="middle" font-size="17" font-weight="bold" fill="#9a3412">Configuração</text>
+  <text x="170" y="74" text-anchor="middle" font-size="13" fill="#9a3412">como o Apache se comporta</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="13" fill="#7c2d12">
+    <rect x="38" y="90" width="264" height="262" rx="8" fill="#ffffff" stroke="#fdba74"/>
+    <text x="52" y="116" font-weight="bold">/etc/apache2/</text>
+    <text x="64" y="142">├── <tspan font-weight="bold" fill="#c2410c">apache2.conf</tspan></text>
+    <text x="64" y="164">├── ports.conf</text>
+    <text x="64" y="186">├── envvars</text>
+    <text x="64" y="208">├── sites-available/</text>
+    <text x="64" y="230">├── sites-enabled/</text>
+    <text x="64" y="252">├── mods-available/</text>
+    <text x="64" y="274">├── mods-enabled/</text>
+    <text x="64" y="296">├── conf-available/</text>
+    <text x="64" y="318">└── conf-enabled/</text>
+  </g>
+
+  <!-- Sites -->
+  <rect x="340" y="20" width="270" height="350" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="475" y="52" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e40af">Sites</text>
+  <text x="475" y="74" text-anchor="middle" font-size="13" fill="#1e40af">o que o visitante recebe</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="13" fill="#1e3a8a">
+    <rect x="358" y="90" width="234" height="120" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+    <text x="372" y="116" font-weight="bold">/var/www/</text>
+    <text x="384" y="142">└── html/</text>
+    <text x="420" y="164">└── <tspan font-weight="bold" fill="#2563eb">index.html</tspan></text>
+  </g>
+  <g font-size="13" fill="#1e40af" text-anchor="middle">
+    <text x="475" y="246">Definido pela diretiva</text>
+    <text x="475" y="268" font-family="Consolas, Menlo, monospace" font-weight="bold">DocumentRoot</text>
+    <text x="475" y="300">GET /foto.png</text>
+    <text x="475" y="320">↓</text>
+    <text x="475" y="340" font-family="Consolas, Menlo, monospace" font-size="12">/var/www/html/foto.png</text>
+  </g>
+
+  <!-- Logs -->
+  <rect x="630" y="20" width="270" height="350" rx="12" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="765" y="52" text-anchor="middle" font-size="17" font-weight="bold" fill="#166534">Logs</text>
+  <text x="765" y="74" text-anchor="middle" font-size="13" fill="#166534">o que aconteceu</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="13" fill="#14532d">
+    <rect x="648" y="90" width="234" height="120" rx="8" fill="#ffffff" stroke="#86efac"/>
+    <text x="662" y="116" font-weight="bold">/var/log/apache2/</text>
+    <text x="674" y="142">├── <tspan font-weight="bold" fill="#16a34a">access.log</tspan></text>
+    <text x="674" y="164">├── <tspan font-weight="bold" fill="#dc2626">error.log</tspan></text>
+    <text x="674" y="186">└── other_vhosts_...</text>
+  </g>
+  <g font-size="13" fill="#166534" text-anchor="middle">
+    <text x="765" y="246"><tspan font-weight="bold">access.log:</tspan> uma linha</text>
+    <text x="765" y="266">por requisição atendida</text>
+    <text x="765" y="300"><tspan font-weight="bold">error.log:</tspan> erros, avisos</text>
+    <text x="765" y="320">e mensagens de inicialização</text>
+    <text x="765" y="348" font-style="italic" fill="#15803d">(leia com sudo)</text>
+  </g>
+
+  <!-- Legenda -->
+  <rect x="24" y="388" width="872" height="52" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="460" y="419" text-anchor="middle" font-size="13" fill="#334155">Mexeu na <tspan font-weight="bold" fill="#ea580c">configuração</tspan>? Rode o configtest e recarregue. Mexeu nos <tspan font-weight="bold" fill="#2563eb">sites</tspan>? Vale na hora. Deu erro? Olhe os <tspan font-weight="bold" fill="#16a34a">logs</tspan>.</text>
+</svg>
