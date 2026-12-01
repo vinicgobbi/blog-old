@@ -1,8 +1,9 @@
 ---
 title: "Apache #10: Logs e troubleshooting"
+date: 2026-12-18 18:00
 categoria: Série Apache
 tags: [linux, apache, servidores, logs]
-capa: assets/img/posts/apache-10-logs-troubleshooting/capa.svg
+capa: assets/img/posts/2026-12-18-apache-10-logs-troubleshooting/capa.svg
 resumo: "No décimo post da série sobre Apache, a gente aprende a investigar problemas: onde ficam os logs e como o logrotate cuida deles, como ler cada campo do access.log, como criar formatos personalizados com o tempo de resposta e como descobrir a causa dos erros 403, 404, 500, 502 e 503."
 ---
 

@@ -1,8 +1,9 @@
 ---
 title: "Apache #6: Módulos, o que são e como usar"
+date: 2026-12-09 18:00
 categoria: Série Apache
 tags: [linux, apache, servidores]
-capa: assets/img/posts/apache-06-modulos/capa.svg
+capa: assets/img/posts/2026-12-09-apache-06-modulos/capa.svg
 resumo: "No sexto post da série sobre Apache, a gente entende os módulos: a diferença entre módulos estáticos e dinâmicos, o que faz a diretiva LoadModule, como habilitar e desabilitar com a2enmod e a2dismod, como ver o que está carregado e quais são os módulos mais usados no dia a dia."
 ---
 

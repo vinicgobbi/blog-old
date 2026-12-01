@@ -1,8 +1,9 @@
 ---
 title: "Apache #3: Entendendo a configuração"
+date: 2026-12-02 18:00
 categoria: Série Apache
 tags: [linux, apache, servidores]
-capa: assets/img/posts/apache-03-configuracao/capa.svg
+capa: assets/img/posts/2026-12-02-apache-03-configuracao/capa.svg
 resumo: "No terceiro post da série sobre Apache, a gente abre a caixa-preta da configuração: como funcionam as diretivas, o que são os contextos <Directory>, <Files> e <Location>, em que ordem eles são aplicados e como o Apache junta tantos arquivos com Include e o esquema de available/enabled. E, de quebra, resolve o aviso AH00558."
 ---
 

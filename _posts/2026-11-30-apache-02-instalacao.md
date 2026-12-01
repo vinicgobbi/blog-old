@@ -1,8 +1,9 @@
 ---
 title: "Apache #2: Instalação e primeiro contato"
+date: 2026-11-30 18:00
 categoria: Série Apache
 tags: [linux, apache, servidores, ubuntu]
-capa: assets/img/posts/apache-02-instalacao/capa.svg
+capa: assets/img/posts/2026-11-30-apache-02-instalacao/capa.svg
 resumo: "Segundo post da série sobre Apache, agora com mão na massa: instalação no Ubuntu Server, liberação do firewall, um passeio pela estrutura de diretórios em /etc/apache2, os comandos para gerenciar o serviço (e a diferença entre restart e graceful) e o nosso primeiro Hello World."
 ---
 

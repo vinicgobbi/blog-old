@@ -1,8 +1,9 @@
 ---
 title: "Apache #7: .htaccess e mod_rewrite"
+date: 2026-12-11 18:00
 categoria: Série Apache
 tags: [linux, apache, servidores]
-capa: assets/img/posts/apache-07-htaccess-mod-rewrite/capa.svg
+capa: assets/img/posts/2026-12-11-apache-07-htaccess-mod-rewrite/capa.svg
 resumo: "No sétimo post da série sobre Apache, a gente entende o .htaccess (o que ele é, quando usar e por que ele custa caro) e coloca o mod_rewrite para trabalhar: RewriteRule, RewriteCond e flags, com exemplos de URLs amigáveis, redirecionamento de www e front controller."
 ---
 

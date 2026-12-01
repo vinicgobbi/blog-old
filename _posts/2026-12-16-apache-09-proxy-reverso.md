@@ -1,8 +1,9 @@
 ---
 title: "Apache #9: Proxy reverso"
+date: 2026-12-16 18:00
 categoria: Série Apache
 tags: [linux, apache, servidores, docker, redes]
-capa: assets/img/posts/apache-09-proxy-reverso/capa.svg
+capa: assets/img/posts/2026-12-16-apache-09-proxy-reverso/capa.svg
 resumo: "No nono post da série sobre Apache, o servidor vira a porta de entrada de outras aplicações: o que é um proxy reverso, como usar o mod_proxy com ProxyPass e ProxyPassReverse, exemplos com uma app Python e com um container Docker, os cabeçalhos X-Forwarded-* e o suporte a WebSocket."
 ---
 

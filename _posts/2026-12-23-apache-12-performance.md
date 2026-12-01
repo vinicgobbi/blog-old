@@ -1,8 +1,9 @@
 ---
 title: "Apache #12: Performance"
+date: 2026-12-23 18:00
 categoria: Série Apache
 tags: [linux, apache, servidores, performance]
-capa: assets/img/posts/apache-12-performance/capa.svg
+capa: assets/img/posts/2026-12-23-apache-12-performance/capa.svg
 resumo: "No último post da série sobre Apache, a gente fala de performance: como escolher e ajustar o MPM (prefork, worker ou event), comprimir as respostas com mod_deflate e mod_brotli, configurar cache com mod_expires e mod_cache e, para não ficar no achismo, medir tudo com o ab num benchmark real no homelab."
 ---
 

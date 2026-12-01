@@ -1,18 +1,19 @@
 ---
 title: "Apache #1: O que é um servidor web e onde o Apache entra"
-author: vinicius
-tags: [apache, servidor web, http]
-categories: [tecnologia, serie-apache]
+date: 2026-11-22 18:00
+categoria: Série Apache
+tags: [linux, apache, servidores, HTTP, httpd]
+capa: assets/img/posts/2026-11-22-apache-01-o-que-e-um-servidor-web/capa.svg
+resumo: "No primeiro post da série sobre Apache, a gente entende o que um servidor web faz de verdade: o modelo cliente-servidor, as quatro etapas de uma requisição (DNS, TCP, TLS e HTTP) e como espiar tudo isso com o curl. No final, um pouco da história do Apache e uma comparação com o Nginx e o Caddy."
 ---
 
-> Este post faz parte da [série sobre Apache]({{ '/posts/serie-apache/' | relative_url }}).
-{: .prompt-tip }
+> Este post faz parte da [Série sobre Apache](/categorias/serie-apache)
 
 ## Introdução
 
 Sejam bem-vindos ao primeiro post da série sobre Apache! Antes de instalar qualquer coisa, quero dar um passo para trás e responder uma pergunta que parece simples, mas que muita gente pula: **o que, exatamente, um servidor web faz?**
 
-No [post sobre DNS]({% post_url 2026-11-11-o-que-e-e-como-funciona-o-dns %}), a gente parou no momento em que o navegador descobre o IP do site. Hoje a história continua dali: como o navegador conversa com o servidor, o que acontece do outro lado e onde o Apache se encaixa nisso tudo. No final, ainda tem um pouco de história e uma comparação com os "concorrentes" mais famosos, o Nginx e o Caddy.
+No [post sobre DNS](/posts/o-que-e-e-como-funciona-o-dns), a gente parou no momento em que o navegador descobre o IP do site. Hoje a história continua dali: como o navegador conversa com o servidor, o que acontece do outro lado e onde o Apache se encaixa nisso tudo. No final, ainda tem um pouco de história e uma comparação com os "concorrentes" mais famosos, o Nginx e o Caddy.
 
 ## O que é um servidor web
 
@@ -25,7 +26,7 @@ Nesta série, quando eu falar em "servidor web", estou falando do **programa**. 
 
 O trabalho dele é, no fundo, bem simples de descrever: ficar **ouvindo** em uma porta de rede (a `80` para HTTP e a `443` para HTTPS), **receber pedidos** de clientes e **devolver respostas**. Esse modelo se chama **cliente-servidor**:
 
-![Cliente e servidor trocando requisição e resposta](/assets/img/posts/apache-01-o-que-e-um-servidor-web/cliente-servidor.svg)
+![Cliente e servidor trocando requisição e resposta](https://apiblog.vinicgobbi.dev.br/storage/media/2026/11/tLzAYGs8IpaarPFVLp9FGhxNellm78iVeOZsqHY9.svg)
 _O modelo cliente-servidor: o cliente pede, o servidor responde_
 
 - O **cliente** é quem faz o pedido. Normalmente é o seu navegador, mas pode ser o `curl` no terminal, um app no celular ou até outro servidor.
@@ -47,10 +48,10 @@ O Apache sabe fazer as duas coisas, e a gente vai ver ambas na série: arquivos 
 
 Agora vamos juntar as peças. Imagina que você digitou `https://www.exemplo.com.br` no navegador e apertou Enter. Até a página aparecer na tela, acontecem basicamente quatro etapas:
 
-![Caminho de uma requisição HTTP: DNS, TCP, TLS e HTTP](/assets/img/posts/apache-01-o-que-e-um-servidor-web/caminho-requisicao.svg)
+![Caminho de uma requisição HTTP: DNS, TCP, TLS e HTTP](https://apiblog.vinicgobbi.dev.br/storage/media/2026/11/vt4VmzOdiBd8lR4R3mbOrHK4w9D5vECpWZMOA8ri.svg)
 _Do Enter até a resposta: as quatro etapas de uma requisição HTTPS_
 
-**1. DNS: descobrir o IP.** Essa é a parte que vimos em detalhes no [post sobre DNS]({% post_url 2026-11-11-o-que-e-e-como-funciona-o-dns %}). O navegador pergunta ao resolvedor qual é o IP de `www.exemplo.com.br` e recebe algo como `203.0.113.10`.
+**1. DNS: descobrir o IP.** Essa é a parte que vimos em detalhes no [post sobre DNS](/posts/o-que-e-e-como-funciona-o-dns). O navegador pergunta ao resolvedor qual é o IP de `www.exemplo.com.br` e recebe algo como `203.0.113.10`.
 
 **2. TCP: abrir a conexão.** Com o IP em mãos, o navegador abre uma conexão **TCP** com o servidor, na porta `443` (ou `80`, se for HTTP sem o "S"). Isso acontece com o famoso *three-way handshake*, uma troca de três mensagens (`SYN`, `SYN-ACK` e `ACK`) que é basicamente um "oi, tá me ouvindo?", "tô sim, e você?", "tô, bora".
 
@@ -91,7 +92,6 @@ Content-Length: 1234
 Repara no cabeçalho `Server`: ele entrega qual servidor web está rodando, a versão e até o sistema operacional. Isso é útil para quem está estudando, mas também para quem está procurando uma versão vulnerável para atacar. No post de segurança a gente vai esconder essa informação.
 
 > O HTTP/2 e o HTTP/3, usados pela maioria dos sites hoje, trocam essas mesmas informações em formato **binário** e de um jeito bem mais eficiente. Mas os conceitos (método, caminho, cabeçalhos, status e corpo) continuam exatamente os mesmos, então entender o HTTP/1.1 já resolve.
-{: .prompt-info }
 
 ### Os códigos de status
 
@@ -147,7 +147,6 @@ curl -sI https://www.exemplo.com.br | grep -i '^server'
 ```
 
 > Faça o teste do `Server` em alguns sites que você usa. Muitos vão mostrar `nginx`, `cloudflare` ou nada, e isso não quer dizer necessariamente que o servidor final não seja um Apache: é bem comum ter outro servidor ou uma CDN na frente.
-{: .prompt-tip }
 
 ## Um pouco de história
 
@@ -160,7 +159,6 @@ O problema veio em 1994, quando o McCool saiu do NCSA e o desenvolvimento pratic
 Em 1995, um grupo desses administradores resolveu se organizar: juntaram os melhores patches em cima do código do NCSA HTTPd e lançaram uma nova versão. Tinha nascido o **Apache**, que chegou na versão 1.0 em dezembro daquele ano.
 
 > Existe uma história famosa de que o nome viria de "**a patchy server**" (um servidor "remendado"), justamente por ter sido montado a partir de vários patches. É um trocadilho tão bom que até chegou a aparecer no FAQ oficial do projeto, mas os próprios fundadores dizem que o nome foi escolhido como uma homenagem ao povo **Apache**, nativo da América do Norte, e que o trocadilho veio depois.
-{: .prompt-info }
 
 O crescimento foi rápido: já em **1996** o Apache passou a ser o servidor web mais usado do mundo, posição que manteve por **mais de 20 anos**. Em 1999, o grupo que mantinha o projeto criou a **Apache Software Foundation** (ASF), uma organização sem fins lucrativos que hoje cuida de centenas de projetos open source, muitos deles sem nenhuma relação com servidores web, como o Kafka, o Cassandra, o Maven e o NetBeans.
 
@@ -188,7 +186,7 @@ No fim dos anos 90, começou a se falar muito no **problema C10K**: como fazer u
 
 Foi pensando nesse problema que o russo **Igor Sysoev** lançou o **Nginx** em 2004. Em vez de um processo por conexão, o Nginx usa poucos processos (normalmente um por núcleo da CPU), e cada um deles roda um **loop de eventos**: fica de olho em milhares de conexões ao mesmo tempo e atende apenas as que têm alguma coisa pronta para ser feita, pulando as que estão esperando.
 
-![Modelo de conexões do Apache comparado ao do Nginx](/assets/img/posts/apache-01-o-que-e-um-servidor-web/modelos-de-conexao.svg)
+![Modelo de conexões do Apache comparado ao do Nginx](https://apiblog.vinicgobbi.dev.br/storage/media/2026/11/SEmrJe2s0tKKUfoYkc9y3Q6gLSq4ptxjgJzUQn44.svg)
 _Apache com prefork/worker de um lado, Nginx com seu loop de eventos do outro_
 
 Uma analogia que eu gosto é a de um restaurante. O modelo clássico do Apache é ter **um garçom exclusivo para cada mesa**: o atendimento é ótimo, mas o garçom fica parado enquanto o cliente lê o cardápio, e o restaurante só comporta tantas mesas quanto tiver garçons. Já o Nginx tem **poucos garçons circulando pelo salão todo**, atendendo quem levanta a mão.
@@ -196,7 +194,6 @@ Uma analogia que eu gosto é a de um restaurante. O modelo clássico do Apache �
 Essa arquitetura deu ao Nginx uma fama enorme de leve e rápido, principalmente para servir arquivos estáticos e para ficar **na frente** de outras aplicações, como proxy reverso. Por volta de 2020, ele passou o Apache na maioria das pesquisas de uso.
 
 > O MPM `event` do Apache existe justamente para diminuir essa diferença, então a briga hoje é bem mais equilibrada do que era em 2004. No último post da série a gente vai comparar os MPMs na prática.
-{: .prompt-tip }
 
 ### O Caddy e o HTTPS automático
 

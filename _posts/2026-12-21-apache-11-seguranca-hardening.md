@@ -1,8 +1,9 @@
 ---
 title: "Apache #11: Segurança e hardening"
+date: 2026-12-21 18:00
 categoria: Série Apache
 tags: [linux, apache, servidores, segurança, apparmor]
-capa: assets/img/posts/apache-11-seguranca-hardening/capa.svg
+capa: assets/img/posts/2026-12-21-apache-11-seguranca-hardening/capa.svg
 resumo: "No décimo primeiro post da série sobre Apache, a gente endurece o servidor em camadas: esconde a versão com ServerTokens e ServerSignature, adiciona cabeçalhos de segurança como HSTS e CSP, revisa permissões e arquivos expostos, entende o papel do AppArmor (e do SELinux) e coloca um WAF com mod_security e o OWASP CRS."
 ---
 

@@ -1,8 +1,9 @@
 ---
 title: "Apache #5: HTTPS com Let's Encrypt"
+date: 2026-12-07 18:00
 categoria: Série Apache
 tags: [linux, apache, servidores, https, segurança]
-capa: assets/img/posts/apache-05-https-lets-encrypt/capa.svg
+capa: assets/img/posts/2026-12-07-apache-05-https-lets-encrypt/capa.svg
 resumo: "No quinto post da série sobre Apache, o nosso servidor ganha HTTPS: um resumo de como o TLS e os certificados funcionam, a emissão de um certificado gratuito com o Let's Encrypt e o Certbot, o redirecionamento de HTTP para HTTPS e a renovação automática. E, para quem tem homelab sem porta aberta, a validação por DNS."
 ---
 

@@ -1,8 +1,9 @@
 ---
 title: "Apache #4: Virtual Hosts, vários sites no mesmo servidor"
+date: 2026-12-04 18:00
 categoria: Série Apache
 tags: [linux, apache, servidores, dns]
-capa: assets/img/posts/apache-04-virtual-hosts/capa.svg
+capa: assets/img/posts/2026-12-04-apache-04-virtual-hosts/capa.svg
 resumo: "No quarto post da série sobre Apache, a gente coloca dois sites no mesmo servidor com os Virtual Hosts: como o cabeçalho Host decide quem responde, como criar e habilitar um VirtualHost com ServerName, ServerAlias e DocumentRoot, como testar sem ter um domínio e o que acontece quando nenhum site combina com o pedido."
 ---
 
