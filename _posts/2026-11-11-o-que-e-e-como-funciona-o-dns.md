@@ -1,9 +1,9 @@
 ---
 title: "O que é, e como funciona o DNS"
-date: 2026-11-11 19:35
-author: vinicius
-tags: [dns, redes, internet]
-categories: [tecnologia, redes]
+date: 2026-11-11 19:36
+categoria: Tecnologia
+tags: [linux, dns, apache, servidores]
+capa: assets/img/posts/2026-11-11-o-que-e-e-como-funciona-o-dns/capa.svg
 ---
 
 ## Introdução
@@ -20,19 +20,18 @@ O problema é que nós, humanos, somos péssimos para decorar números. Imagina 
 
 É aí que entra o **DNS** (*Domain Name System*, ou Sistema de Nomes de Domínio): ele é o responsável por traduzir nomes que a gente entende em endereços IP que os computadores entendem.
 
-![Analogia do DNS com a agenda de contatos](/assets/img/posts/2026-11-11-o-que-e-e-como-funciona-o-dns/dns-agenda.svg)
+![Analogia do DNS com a agenda de contatos](https://apiblog.vinicgobbi.dev.br/storage/media/2026/11/NwqMgpmXbf3ErzHxn3k5QSgEJCofOOnjgmdRN16L.svg)
 _O DNS funciona como a agenda de contatos da internet_
 
 A melhor analogia que eu conheço é a da **agenda do celular**: você não decora o número de todo mundo, você procura pelo nome "Mãe" e a agenda te devolve o número. O DNS faz exatamente isso, só que para a internet inteira.
 
 > Os IPs usados neste post (`203.0.113.10` e `2001:db8::10`) são endereços reservados para documentação e exemplos, ou seja, não apontam para nenhum servidor real.
-{: .prompt-info }
 
 ## Anatomia de um domínio
 
 Antes de ver como a consulta acontece, vale entender como um nome de domínio é organizado. O DNS é **hierárquico**, parecido com uma árvore genealógica (ou com a estrutura de pastas do seu computador), e o nome é lido **da direita para a esquerda**, do mais geral para o mais específico.
 
-![Hierarquia do DNS](/assets/img/posts/2026-11-11-o-que-e-e-como-funciona-o-dns/dns-hierarquia.svg)
+![Hierarquia do DNS](https://apiblog.vinicgobbi.dev.br/storage/media/2026/11/OsqZUPOg7WYqPP07TjpJJNLz9LXN8qCTKfEI1Gmw.svg)
 _A árvore do DNS, destacando o caminho até blog.vinicgobbi.dev.br_
 
 Pegando o endereço deste blog como exemplo:
@@ -58,7 +57,7 @@ Para uma consulta DNS acontecer, quatro "personagens" principais participam:
 
 Agora sim, juntando tudo! Vamos imaginar que você digitou `blog.vinicgobbi.dev.br` no navegador e o seu computador não faz ideia de qual é o IP dele:
 
-![Fluxo de resolução DNS](/assets/img/posts/2026-11-11-o-que-e-e-como-funciona-o-dns/dns-resolucao.svg)
+![Fluxo de resolução DNS](https://apiblog.vinicgobbi.dev.br/storage/media/2026/11/8KnoPpiyn6EEn20orgFaxeam5bZ28xPB4U9MjkJP.svg)
 _O caminho completo de uma consulta DNS_
 
 1. O seu computador pergunta ao **resolvedor recursivo**: "qual o IP de `blog.vinicgobbi.dev.br`?"
@@ -86,7 +85,6 @@ Então, se alguém que usa o mesmo provedor que você acessou o site há pouco t
 Mas por quanto tempo essa resposta fica guardada? Isso é definido pelo **TTL** (*Time To Live*), um valor em segundos que o dono do domínio configura em cada registro. Um TTL de `3600`, por exemplo, diz: "pode guardar essa resposta por até 1 hora".
 
 > É por causa do TTL que, quando você muda o IP de um domínio, a alteração não aparece para todo mundo na hora. Muita gente chama isso de "propagação de DNS", mas na verdade não tem nada se propagando: os caches espalhados pelo mundo só estão esperando o TTL antigo expirar para buscar a informação nova.
-{: .prompt-tip }
 
 ## Tipos de registros DNS
 
@@ -139,7 +137,6 @@ dig +trace blog.vinicgobbi.dev.br
 O `dig +trace` é o meu favorito, porque mostra na prática exatamente o passo a passo que vimos na imagem lá em cima.
 
 > No Windows, o comando equivalente é o `nslookup`, que também existe no Linux: `nslookup blog.vinicgobbi.dev.br`. Se o `dig` não estiver instalado na sua distro, ele normalmente vem no pacote `bind-utils` (Fedora) ou `dnsutils` (Debian/Ubuntu).
-{: .prompt-info }
 
 ## E a privacidade?
 

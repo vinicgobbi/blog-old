@@ -1,10 +1,9 @@
 ---
 title: "Como migrar para o Linux mudou minha vida e minha forma de pensar"
-date: 2025-02-13 22:00
-last_modified_at: 2026-08-22 12:13
-author: vinicius
+date: 2025-02-14 01:00
+categoria: Pessoal
 tags: [linux, windows]
-categories: [pessoal]
+capa: assets/img/posts/2025-02-14-como-linux-mudou-minha-vida/capa.svg
 ---
 
 # Introdução

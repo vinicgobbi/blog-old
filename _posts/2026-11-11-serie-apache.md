@@ -1,16 +1,17 @@
 ---
 title: "Série Apache: do zero ao servidor em produção"
 date: 2026-11-11 23:24
-author: vinicius
-tags: [apache, linux, servidor web]
-categories: [tecnologia, serie-apache]
+categoria: Série Apache
+tags: [linux, apache, servidores]
+capa: assets/img/posts/2026-11-11-serie-apache/capa.svg
+resumo: "Anúncio da série sobre o Apache HTTP Server: 12 posts curtos e práticos que evoluem o mesmo servidor do zero até a produção. A gente passa pelos fundamentos, Virtual Hosts, HTTPS com Let's Encrypt, módulos, PHP, proxy reverso, logs, segurança e performance, sempre no Ubuntu Server."
 ---
 
 ## Introdução
 
 Sejam bem-vindos a mais um post! Dessa vez é um pouco diferente: em vez de um assunto fechado, quero anunciar uma **série de posts** sobre um software que roda por trás de uma parte enorme da internet: o **Apache HTTP Server**, ou simplesmente **Apache**.
 
-No [post sobre DNS]({% post_url 2026-11-11-o-que-e-e-como-funciona-o-dns %}), a gente viu como o seu computador descobre o IP de um site a partir do nome dele. Mas e depois? O que acontece quando a sua requisição finalmente chega no servidor? Quem recebe, decide o que responder e devolve a página para o navegador? É exatamente aí que entra o servidor web, e é essa a história que eu quero contar nessa série.
+No [post sobre DNS](/posts/o-que-e-e-como-funciona-o-dns), a gente viu como o seu computador descobre o IP de um site a partir do nome dele. Mas e depois? O que acontece quando a sua requisição finalmente chega no servidor? Quem recebe, decide o que responder e devolve a página para o navegador? É exatamente aí que entra o servidor web, e é essa a história que eu quero contar nessa série.
 
 ## Por que o Apache?
 
@@ -44,7 +45,6 @@ A ideia é que cada post seja curto e focado em um assunto, e que a série vá e
 12. **Performance:** MPMs, cache, compressão e um benchmark simples para medir o resultado.
 
 > A ordem e os temas podem mudar um pouco ao longo do caminho. Conforme os posts forem saindo, vou atualizar a lista acima com os links para cada um.
-{: .prompt-info }
 
 ## O que você vai precisar
 

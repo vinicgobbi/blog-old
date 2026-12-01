@@ -1,10 +1,9 @@
 ---
 title: "Um pouco mais sobre mim"
-date: 2023-07-20 07:20
-last_modified_at: 2026-08-22 12:13
-author: vinicius
-tags: [apresentação]
-categories: [pessoal]
+date: 2023-07-20 13:20
+categoria: Apresentação
+tags: [pessoal]
+capa: assets/img/posts/2023-07-20-um-pouco-mais-sobre-mim/capa.svg
 ---
 
 Olá pessoal, eu me chamo Vinícius, e nesse post eu vim falar de mim para vocês!

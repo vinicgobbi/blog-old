@@ -1,10 +1,9 @@
 ---
 title: "Linux ou Windows? Na minha opinião"
-date: 2023-07-20 20:28
-last_modified_at: 2026-08-22 13:15
-author: vinicius
-tags: [linux, windows]
-categories: [tecnologia, sistemas operacionais]
+date: 2023-07-20 16:15
+categoria: Tecnologia
+tags: [linux, windows, sistemas operacionais]
+capa: assets/img/posts/2023-07-20-linux-ou-windows-na-minha-opiniao/capa.svg
 ---
 
 Durante os últimos anos, uma coisa que eu vi várias vezes foi alguém dizer que um sistema operacional era melhor do que o outro por causa de algum motivo, mesmo que aquilo sequer fizesse sentido para  a maior parte das pessoas, ou até mesmo fosse algo relevante para alguém dele, então hoje vim dar minha opinião sobre o assunto, e quem sabe pode clarear as ideias de você leitor
