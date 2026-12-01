@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ea580c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#334155"/>
+    </pattern>
+    <linearGradient id="unidade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <marker id="seta-laranja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="630" fill="url(#fundo)"/>
+  <rect width="1200" height="630" fill="url(#pontos)" opacity="0.6"/>
+  <circle cx="900" cy="320" r="340" fill="url(#brilho)"/>
+  <rect x="0" y="0" width="10" height="630" fill="#ea580c"/>
+
+  <!-- Texto -->
+  <rect x="80" y="130" width="268" height="44" rx="22" fill="#ea580c" fill-opacity="0.15" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="214.0" y="159" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="2" fill="#fdba74">SÉRIE APACHE · #11</text>
+
+  <text x="80" y="275" font-size="68" font-weight="800" fill="#f8fafc">Segurança e</text>
+  <text x="80" y="355" font-size="68" font-weight="800" fill="#fb923c">hardening</text>
+  <text x="80" y="420" font-size="30" fill="#cbd5e1">defesa em camadas</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#64748b">
+    <text x="80" y="555">blog.vinicgobbi.dev.br</text>
+  </g>
+
+  <!-- Ilustração -->
+  <g transform="translate(870 320)">
+    <path d="M0 -150 L120 -105 V10 C120 90 60 135 0 160 C-60 135 -120 90 -120 10 V-105 Z" transform="scale(1.0)" fill="#0b1220" stroke="#fb923c" stroke-width="6"/>
+    <path d="M0 -150 L120 -105 V10 C120 90 60 135 0 160 C-60 135 -120 90 -120 10 V-105 Z" transform="scale(0.8200000000000001)" fill="#0b1220" stroke="#f97316" stroke-width="5"/>
+    <path d="M0 -150 L120 -105 V10 C120 90 60 135 0 160 C-60 135 -120 90 -120 10 V-105 Z" transform="scale(0.64)" fill="#0b1220" stroke="#ea580c" stroke-width="4"/>
+    <path d="M0 -150 L120 -105 V10 C120 90 60 135 0 160 C-60 135 -120 90 -120 10 V-105 Z" transform="scale(0.45999999999999996)" fill="#1e293b" stroke="#c2410c" stroke-width="3"/>
+    <g transform="translate(0 -6)">
+      <rect x="-24" y="2" width="48" height="38" rx="6" fill="#fb923c"/>
+      <path d="M-15 2 v-12 a15 15 0 0 1 30 0 v12" fill="none" stroke="#fb923c" stroke-width="7"/>
+      <circle cx="0" cy="18" r="6" fill="#0b1220"/><rect x="-2.5" y="20" width="5" height="12" fill="#0b1220"/>
+    </g>
+  </g>
+  <g font-size="15" font-family="Consolas, Menlo, monospace">
+    <text x="1012" y="190" fill="#fdba74">ServerTokens</text>
+    <text x="1012" y="250" fill="#fdba74">headers</text>
+    <text x="1012" y="310" fill="#fdba74">AppArmor</text>
+    <text x="1012" y="370" fill="#fdba74">mod_security</text>
+  </g>
+  <g stroke="#475569" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="960" y1="185" x2="1006" y2="185"/><line x1="985" y1="245" x2="1006" y2="245"/>
+    <line x1="975" y1="305" x2="1006" y2="305"/><line x1="960" y1="365" x2="1006" y2="365"/>
+  </g>
+</svg>

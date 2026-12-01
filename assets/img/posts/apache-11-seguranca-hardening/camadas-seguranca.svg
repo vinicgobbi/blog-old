@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="seta-vermelha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="920" height="470" rx="16" fill="#ffffff"/>
+
+  <!-- Ataque -->
+  <text x="70" y="44" text-anchor="middle" font-size="13" font-weight="bold" fill="#b91c1c">ataque</text>
+  <line x1="70" y1="54" x2="70" y2="388" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#seta-vermelha)"/>
+
+  <!-- Camadas -->
+  <g font-size="13">
+    <rect x="120" y="30" width="780" height="52" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+    <text x="140" y="53" font-weight="bold" fill="#7f1d1d">1. Firewall e portas</text>
+    <text x="140" y="71" fill="#991b1b">só 80 e 443 abertas; apps no 127.0.0.1 (#2, #9)</text>
+    <text x="880" y="62" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="12" fill="#991b1b">ufw · 127.0.0.1</text>
+
+    <rect x="120" y="90" width="780" height="52" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+    <text x="140" y="113" font-weight="bold" fill="#7c2d12">2. HTTPS</text>
+    <text x="140" y="131" fill="#9a3412">ninguém lê nem altera o tráfego no caminho (#5)</text>
+    <text x="880" y="122" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="12" fill="#9a3412">Let's Encrypt · HSTS</text>
+
+    <rect x="120" y="150" width="780" height="52" rx="10" fill="#fefce8" stroke="#fde68a"/>
+    <text x="140" y="173" font-weight="bold" fill="#713f12">3. WAF</text>
+    <text x="140" y="191" fill="#854d0e">filtra injeção de SQL, XSS e afins antes da aplicação</text>
+    <text x="880" y="182" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="12" fill="#854d0e">mod_security + OWASP CRS</text>
+
+    <rect x="120" y="210" width="780" height="52" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+    <text x="140" y="233" font-weight="bold" fill="#14532d">4. Configuração do Apache</text>
+    <text x="140" y="251" fill="#166534">sem versão, sem listagem, sem arquivos ocultos, cabeçalhos de segurança</text>
+    <text x="880" y="242" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="12" fill="#166534">ServerTokens · Header</text>
+
+    <rect x="120" y="270" width="780" height="52" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+    <text x="140" y="293" font-weight="bold" fill="#1e3a8a">5. Permissões de arquivos</text>
+    <text x="140" y="311" fill="#1e40af">www-data só lê; escrita só em upload e cache (#8)</text>
+    <text x="880" y="302" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="12" fill="#1e40af">644 · 755 · nunca 777</text>
+
+    <rect x="120" y="330" width="780" height="52" rx="10" fill="#f5f3ff" stroke="#c4b5fd"/>
+    <text x="140" y="353" font-weight="bold" fill="#4c1d95">6. Confinamento (MAC)</text>
+    <text x="140" y="371" fill="#5b21b6">se alguém entrar, o kernel limita o que o Apache pode tocar</text>
+    <text x="880" y="362" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="12" fill="#5b21b6">AppArmor · SELinux</text>
+  </g>
+
+  <!-- Alvo -->
+  <rect x="24" y="394" width="92" height="40" rx="10" fill="#0f172a"/>
+  <text x="70" y="419" text-anchor="middle" font-size="13" font-weight="bold" fill="#fdba74">dados</text>
+
+  <!-- Legenda -->
+  <text x="508" y="420" text-anchor="middle" font-size="13" fill="#334155">Cada camada fecha uma porta. Para chegar nos dados, o atacante precisa passar por <tspan font-weight="bold" fill="#ea580c">todas</tspan>.</text>
+  <text x="508" y="444" text-anchor="middle" font-size="13" fill="#334155">E, por baixo de tudo: <tspan font-weight="bold">manter o sistema atualizado</tspan>.</text>
+</svg>
