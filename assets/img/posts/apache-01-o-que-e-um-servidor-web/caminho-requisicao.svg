@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 730" width="920" height="730" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="seta-azul" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="seta-verde" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+  <rect width="920" height="730" rx="16" fill="#ffffff"/>
+
+  <!-- Faixas das etapas -->
+  <rect x="20" y="110" width="880" height="110" rx="10" fill="#fff7ed" stroke="#fed7aa"/>
+  <rect x="20" y="230" width="880" height="140" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="20" y="380" width="880" height="140" rx="10" fill="#f5f3ff" stroke="#ddd6fe"/>
+  <rect x="20" y="530" width="880" height="110" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+
+  <g font-size="13" font-weight="bold">
+    <text x="34" y="132" fill="#9a3412">1 · DNS</text>
+    <text x="34" y="252" fill="#334155">2 · TCP</text>
+    <text x="34" y="402" fill="#5b21b6">3 · TLS</text>
+    <text x="34" y="552" fill="#1e40af">4 · HTTP</text>
+  </g>
+  <g font-size="11" fill="#64748b" font-style="italic">
+    <text x="34" y="150">descobre o IP</text>
+    <text x="34" y="270">abre a conexão</text>
+    <text x="34" y="420">só no HTTPS</text>
+    <text x="34" y="570">pede a página</text>
+  </g>
+
+  <!-- Participantes -->
+  <rect x="140" y="30" width="160" height="56" rx="12" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="220" y="63" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">Navegador</text>
+
+  <rect x="420" y="30" width="160" height="56" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="500" y="63" text-anchor="middle" font-size="16" font-weight="bold" fill="#9a3412">Resolvedor DNS</text>
+
+  <rect x="700" y="30" width="160" height="56" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="780" y="57" text-anchor="middle" font-size="16" font-weight="bold" fill="#9a3412">Servidor web</text>
+  <text x="780" y="76" text-anchor="middle" font-size="12" fill="#9a3412" font-family="Consolas, Menlo, monospace">203.0.113.10</text>
+
+  <!-- Linhas de vida -->
+  <g stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 5">
+    <line x1="220" y1="86" x2="220" y2="650"/>
+    <line x1="500" y1="86" x2="500" y2="650"/>
+    <line x1="780" y1="86" x2="780" y2="650"/>
+  </g>
+
+  <!-- Pedidos (azul) -->
+  <g stroke="#2563eb" stroke-width="2.5" fill="none">
+    <line x1="220" y1="160" x2="497" y2="160" marker-end="url(#seta-azul)"/>
+    <line x1="220" y1="280" x2="777" y2="280" marker-end="url(#seta-azul)"/>
+    <line x1="220" y1="350" x2="777" y2="350" marker-end="url(#seta-azul)"/>
+    <line x1="220" y1="430" x2="777" y2="430" marker-end="url(#seta-azul)"/>
+    <line x1="220" y1="500" x2="777" y2="500" marker-end="url(#seta-azul)"/>
+    <line x1="220" y1="580" x2="777" y2="580" marker-end="url(#seta-azul)"/>
+  </g>
+
+  <!-- Respostas (verde) -->
+  <g stroke="#16a34a" stroke-width="2.5" fill="none">
+    <line x1="500" y1="200" x2="223" y2="200" marker-end="url(#seta-verde)"/>
+    <line x1="780" y1="315" x2="223" y2="315" marker-end="url(#seta-verde)"/>
+    <line x1="780" y1="465" x2="223" y2="465" marker-end="url(#seta-verde)"/>
+    <line x1="780" y1="620" x2="223" y2="620" marker-end="url(#seta-verde)"/>
+  </g>
+
+  <!-- Rótulos -->
+  <g font-size="13" text-anchor="middle" font-family="Consolas, Menlo, monospace">
+    <text x="360" y="152" fill="#1e40af">qual o IP de www.exemplo.com.br?</text>
+    <text x="360" y="192" fill="#166534">203.0.113.10</text>
+
+    <text x="640" y="272" fill="#1e40af">SYN</text>
+    <text x="640" y="307" fill="#166534">SYN-ACK</text>
+    <text x="640" y="342" fill="#1e40af">ACK</text>
+
+    <text x="640" y="422" fill="#1e40af">ClientHello</text>
+    <text x="640" y="457" fill="#166534">ServerHello + certificado</text>
+    <text x="640" y="492" fill="#1e40af">troca de chaves</text>
+
+    <text x="640" y="572" fill="#1e40af">GET / HTTP/1.1</text>
+    <text x="640" y="612" fill="#166534">HTTP/1.1 200 OK + HTML</text>
+  </g>
+
+  <!-- Destaque: Apache entra aqui -->
+  <rect x="800" y="560" width="92" height="50" rx="8" fill="#ea580c"/>
+  <text x="846" y="581" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">o Apache</text>
+  <text x="846" y="598" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">entra aqui</text>
+
+  <!-- Legenda -->
+  <rect x="24" y="658" width="872" height="56" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="460" y="682" text-anchor="middle" font-size="13" fill="#334155">Depois de receber o HTML, o navegador repete a etapa 4 para cada CSS, JavaScript e imagem da página,</text>
+  <text x="460" y="701" text-anchor="middle" font-size="13" fill="#334155">reaproveitando a mesma conexão. As etapas 1 a 3 só acontecem de novo quando a conexão é fechada.</text>
+</svg>
